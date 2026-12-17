@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#020617"/>
+<stop offset="100%" stop-color="#102c50"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".12"/>
+</pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g transform="translate(85 80)" stroke="#38bdf8" stroke-width="3" fill="none">
+<path d="M65 0L125 35V105L65 140L5 105V35Z"/>
+<path d="M65 0V140M5 35L125 105M125 35L5 105"/>
+<circle cx="65" cy="70" r="12" fill="#38bdf8"/>
+<circle cx="65" cy="0" r="5" fill="#38bdf8"/>
+<circle cx="125" cy="35" r="5" fill="#38bdf8"/>
+<circle cx="125" cy="105" r="5" fill="#38bdf8"/>
+<circle cx="65" cy="140" r="5" fill="#38bdf8"/>
+<circle cx="5" cy="105" r="5" fill="#38bdf8"/>
+<circle cx="5" cy="35" r="5" fill="#38bdf8"/>
+</g>
+<text x="260" y="120" font-family="Arial,sans-serif" font-size="65" font-weight="bold" fill="#f8fafc" letter-spacing="3">NEXUS ACADEMY</text>
+<text x="265" y="165" font-family="Arial,sans-serif" font-size="23" fill="#38bdf8" letter-spacing="5">INTELLIGENT LEARNING SYSTEMS</text>
+<text x="265" y="205" font-family="Arial,sans-serif" font-size="20" fill="#94a3b8">AI-Powered Universal Education Platform</text>
+<path d="M85 250H1115" stroke="#38bdf8" stroke-opacity=".4"/>
+<text x="600" y="280" text-anchor="middle" font-family="monospace" font-size="15" fill="#7dd3fc" letter-spacing="4">LEARN / BUILD / MASTER</text>
+</svg>
