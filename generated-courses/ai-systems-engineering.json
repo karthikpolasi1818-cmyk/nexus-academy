@@ -1,0 +1,68 @@
+﻿{
+    "status":  "generated",
+    "content_type":  "course_outline",
+    "model":  "llama3.2:3b",
+    "total_days":  90,
+    "total_hours":  1080.0,
+    "course":  {
+                   "title":  "AI Systems Engineering",
+                   "description":  "Design, develop, and deploy intelligent systems",
+                   "prerequisites":  [
+                                         "Basic programming skills"
+                                     ],
+                   "modules":  [
+                                   {
+                                       "title":  "Introduction to AI",
+                                       "topics":  [
+                                                      "Machine learning basics",
+                                                      "Deep learning fundamentals"
+                                                  ],
+                                       "exercise":  "Implement a simple neural network"
+                                   },
+                                   {
+                                       "title":  "AI Frameworks and Libraries",
+                                       "topics":  [
+                                                      "TensorFlow",
+                                                      "PyTorch",
+                                                      "Keras"
+                                                  ],
+                                       "exercise":  "Build a convolutional neural network"
+                                   },
+                                   {
+                                       "title":  "Computer Vision and Image Processing",
+                                       "topics":  [
+                                                      "Image classification",
+                                                      "Object detection"
+                                                  ],
+                                       "exercise":  "Develop a facial recognition system"
+                                   },
+                                   {
+                                       "title":  "Natural Language Processing",
+                                       "topics":  [
+                                                      "Text classification",
+                                                      "Sentiment analysis"
+                                                  ],
+                                       "exercise":  "Create a chatbot"
+                                   },
+                                   {
+                                       "title":  "AI Deployment and Management",
+                                       "topics":  [
+                                                      "Containerization",
+                                                      "Cloud deployment"
+                                                  ],
+                                       "exercise":  "Deploy a machine learning model to a cloud platform"
+                                   },
+                                   {
+                                       "title":  "Advanced Topics in AI",
+                                       "topics":  [
+                                                      "Reinforcement learning",
+                                                      "Generative models"
+                                                  ],
+                                       "exercise":  "Implement a reinforcement learning algorithm"
+                                   }
+                               ],
+                   "projects":  [
+                                    "Develop a full-stack AI application"
+                                ]
+               }
+}

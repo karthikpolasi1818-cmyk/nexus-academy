@@ -1,0 +1,88 @@
+{
+  "status": "generated",
+  "content_type": "course_outline",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "duration_seconds": 2.8,
+  "total_days": 30,
+  "total_hours": 60.0,
+  "course": {
+    "title": "Machine Learning Mastery: From Zero to Industry-Ready",
+    "description": "A comprehensive 30-day intensive program designed to take students from basic programming to building, deploying, and scaling production-grade machine learning models.",
+    "prerequisites": [
+      "Basic Python programming",
+      "High school level algebra and statistics",
+      "Comfort with command line basics"
+    ],
+    "modules": [
+      {
+        "title": "Foundations of Data Science",
+        "topics": [
+          "Python for Data Analysis",
+          "NumPy and Pandas",
+          "Data Visualization with Matplotlib/Seaborn"
+        ],
+        "exercise": "Clean and visualize a raw CSV dataset using Pandas."
+      },
+      {
+        "title": "Supervised Learning Fundamentals",
+        "topics": [
+          "Linear Regression",
+          "Logistic Regression",
+          "Evaluation Metrics (RMSE, Precision, Recall)"
+        ],
+        "exercise": "Build a house price predictor using Scikit-Learn."
+      },
+      {
+        "title": "Advanced Supervised Learning",
+        "topics": [
+          "Decision Trees",
+          "Random Forests",
+          "Gradient Boosting (XGBoost/LightGBM)"
+        ],
+        "exercise": "Implement a classification model to predict customer churn."
+      },
+      {
+        "title": "Unsupervised Learning and Dimensionality Reduction",
+        "topics": [
+          "K-Means Clustering",
+          "Hierarchical Clustering",
+          "PCA (Principal Component Analysis)"
+        ],
+        "exercise": "Segment a customer base using K-Means clustering."
+      },
+      {
+        "title": "Deep Learning and Neural Networks",
+        "topics": [
+          "Perceptrons",
+          "Backpropagation",
+          "Introduction to TensorFlow/Keras"
+        ],
+        "exercise": "Build a multi-layer perceptron to classify handwritten digits (MNIST)."
+      },
+      {
+        "title": "Computer Vision and NLP",
+        "topics": [
+          "Convolutional Neural Networks (CNNs)",
+          "Text Preprocessing",
+          "Word Embeddings and RNNs"
+        ],
+        "exercise": "Create a sentiment analysis tool for movie reviews."
+      },
+      {
+        "title": "MLOps and Model Deployment",
+        "topics": [
+          "Model Serialization",
+          "Flask/FastAPI for APIs",
+          "Docker basics",
+          "Cloud Deployment (AWS/GCP)"
+        ],
+        "exercise": "Containerize a trained model and deploy it as a REST API."
+      }
+    ],
+    "projects": [
+      "End-to-End Predictive Analytics Dashboard: Build a full pipeline from data ingestion to a Streamlit visualization app.",
+      "Production-Grade Recommendation System: Develop a collaborative filtering model and deploy it using a cloud-based microservice architecture."
+    ]
+  }
+}

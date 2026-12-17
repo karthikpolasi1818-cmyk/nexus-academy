@@ -1,0 +1,69 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+dist/
+build/
+.pytest_cache/
+uploads/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+
+# Private data
+uploads/
+storage/
+documents/
+data/
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.log
+
+# Backups
+.nexus*
+*backup*/
+*.bak
+*.backup*
+*.zip
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backups and testing scripts
+*backup*
+backend/benchmark_gemini.py
+backend/check_models.py
+backend/test_gemini.py

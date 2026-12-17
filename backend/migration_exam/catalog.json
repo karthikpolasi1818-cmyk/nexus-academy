@@ -1,0 +1,584 @@
+[
+  {
+    "code": "GATE-AE",
+    "name": "GATE AE Aerospace Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-AG",
+    "name": "GATE AG Agricultural Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-AR",
+    "name": "GATE AR Architecture and Planning",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-BM",
+    "name": "GATE BM Biomedical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-BT",
+    "name": "GATE BT Biotechnology",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-CE",
+    "name": "GATE CE Civil Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-CH",
+    "name": "GATE CH Chemical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-CS",
+    "name": "GATE CS Computer Science and Information Technology",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-CY",
+    "name": "GATE CY Chemistry",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-DA",
+    "name": "GATE DA Data Science and Artificial Intelligence",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-EC",
+    "name": "GATE EC Electronics and Communication Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-EE",
+    "name": "GATE EE Electrical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-ES",
+    "name": "GATE ES Environmental Science and Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-EY",
+    "name": "GATE EY Ecology and Evolution",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-GE",
+    "name": "GATE GE Geomatics Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-GG",
+    "name": "GATE GG Geology and Geophysics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-IN",
+    "name": "GATE IN Instrumentation Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-MA",
+    "name": "GATE MA Mathematics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-ME",
+    "name": "GATE ME Mechanical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-MN",
+    "name": "GATE MN Mining Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-MT",
+    "name": "GATE MT Metallurgical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-NM",
+    "name": "GATE NM Naval Architecture and Marine Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-PE",
+    "name": "GATE PE Petroleum Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-PH",
+    "name": "GATE PH Physics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-PI",
+    "name": "GATE PI Production and Industrial Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-ST",
+    "name": "GATE ST Statistics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-TF",
+    "name": "GATE TF Textile Engineering and Fibre Science",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-XE",
+    "name": "GATE XE Engineering Sciences",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-XH",
+    "name": "GATE XH Humanities and Social Sciences",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "GATE-XL",
+    "name": "GATE XL Life Sciences",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/"
+  },
+  {
+    "code": "CAT",
+    "name": "CAT",
+    "category": "Management",
+    "source": "https://iimcat.ac.in/"
+  },
+  {
+    "code": "XAT",
+    "name": "XAT",
+    "category": "Management",
+    "source": "https://xatonline.in/"
+  },
+  {
+    "code": "CMAT",
+    "name": "CMAT",
+    "category": "Management",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "UPSC-CSE",
+    "name": "UPSC CSE",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/"
+  },
+  {
+    "code": "UPSC-IFOS",
+    "name": "UPSC IFOS",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/"
+  },
+  {
+    "code": "UPSC-ESE",
+    "name": "UPSC ESE",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/"
+  },
+  {
+    "code": "NDA",
+    "name": "NDA",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/"
+  },
+  {
+    "code": "CDS",
+    "name": "CDS",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/"
+  },
+  {
+    "code": "CAPF",
+    "name": "CAPF",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/"
+  },
+  {
+    "code": "SSC-CGL",
+    "name": "SSC CGL",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "SSC-CHSL",
+    "name": "SSC CHSL",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "SSC-MTS",
+    "name": "SSC MTS",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "SSC-CPO",
+    "name": "SSC CPO",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "SSC-JE",
+    "name": "SSC JE",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "SSC-GD",
+    "name": "SSC GD",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "SSC-STENO",
+    "name": "SSC STENO",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/"
+  },
+  {
+    "code": "IBPS-PO",
+    "name": "IBPS PO",
+    "category": "Banking",
+    "source": "https://www.ibps.in/"
+  },
+  {
+    "code": "IBPS-CSA",
+    "name": "IBPS CSA",
+    "category": "Banking",
+    "source": "https://www.ibps.in/"
+  },
+  {
+    "code": "IBPS-SO",
+    "name": "IBPS SO",
+    "category": "Banking",
+    "source": "https://www.ibps.in/"
+  },
+  {
+    "code": "IBPS-RRB",
+    "name": "IBPS RRB",
+    "category": "Banking",
+    "source": "https://www.ibps.in/"
+  },
+  {
+    "code": "SBI-PO",
+    "name": "SBI PO",
+    "category": "Banking",
+    "source": "https://sbi.co.in/"
+  },
+  {
+    "code": "SBI-CLERK",
+    "name": "SBI CLERK",
+    "category": "Banking",
+    "source": "https://sbi.co.in/"
+  },
+  {
+    "code": "RBI-GRADE-B",
+    "name": "RBI GRADE B",
+    "category": "Regulatory",
+    "source": "https://www.rbi.org.in/"
+  },
+  {
+    "code": "RBI-ASSISTANT",
+    "name": "RBI ASSISTANT",
+    "category": "Regulatory",
+    "source": "https://www.rbi.org.in/"
+  },
+  {
+    "code": "SEBI-GRADE-A",
+    "name": "SEBI GRADE A",
+    "category": "Regulatory",
+    "source": "https://www.sebi.gov.in/"
+  },
+  {
+    "code": "NABARD-GRADE-A",
+    "name": "NABARD GRADE A",
+    "category": "Regulatory",
+    "source": "https://www.nabard.org/"
+  },
+  {
+    "code": "RRB-NTPC",
+    "name": "RRB NTPC",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "code": "RRB-ALP",
+    "name": "RRB ALP",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "code": "RRB-JE",
+    "name": "RRB JE",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "code": "RRB-GROUP-D",
+    "name": "RRB GROUP D",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "code": "RRB-TECHNICIAN",
+    "name": "RRB TECHNICIAN",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "code": "AFCAT",
+    "name": "AFCAT",
+    "category": "Defence",
+    "source": "https://afcat.cdac.in/"
+  },
+  {
+    "code": "ARMY-AGNIVEER",
+    "name": "ARMY AGNIVEER",
+    "category": "Defence",
+    "source": "https://joinindianarmy.nic.in/"
+  },
+  {
+    "code": "ISRO",
+    "name": "ISRO",
+    "category": "Engineering recruitment",
+    "source": "https://www.isro.gov.in/"
+  },
+  {
+    "code": "DRDO",
+    "name": "DRDO",
+    "category": "Engineering recruitment",
+    "source": "https://www.drdo.gov.in/"
+  },
+  {
+    "code": "BARC",
+    "name": "BARC",
+    "category": "Engineering recruitment",
+    "source": "https://www.barc.gov.in/"
+  },
+  {
+    "code": "TGPSC-GROUP-1",
+    "name": "TGPSC GROUP 1",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/"
+  },
+  {
+    "code": "TGPSC-GROUP-2",
+    "name": "TGPSC GROUP 2",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/"
+  },
+  {
+    "code": "TGPSC-GROUP-3",
+    "name": "TGPSC GROUP 3",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/"
+  },
+  {
+    "code": "TGPSC-GROUP-4",
+    "name": "TGPSC GROUP 4",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/"
+  },
+  {
+    "code": "APPSC-GROUP-1",
+    "name": "APPSC GROUP 1",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/"
+  },
+  {
+    "code": "APPSC-GROUP-2",
+    "name": "APPSC GROUP 2",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/"
+  },
+  {
+    "code": "APPSC-GROUP-3",
+    "name": "APPSC GROUP 3",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/"
+  },
+  {
+    "code": "APPSC-GROUP-4",
+    "name": "APPSC GROUP 4",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/"
+  },
+  {
+    "code": "MPSC",
+    "name": "MPSC",
+    "category": "State government",
+    "source": "https://mpsc.gov.in/"
+  },
+  {
+    "code": "UPPSC",
+    "name": "UPPSC",
+    "category": "State government",
+    "source": "https://uppsc.up.nic.in/"
+  },
+  {
+    "code": "TNPSC",
+    "name": "TNPSC",
+    "category": "State government",
+    "source": "https://www.tnpsc.gov.in/"
+  },
+  {
+    "code": "KERALA-PSC",
+    "name": "KERALA PSC",
+    "category": "State government",
+    "source": "https://www.keralapsc.gov.in/"
+  },
+  {
+    "code": "BPSC",
+    "name": "BPSC",
+    "category": "State government",
+    "source": "https://bpsc.bihar.gov.in/"
+  },
+  {
+    "code": "RPSC",
+    "name": "RPSC",
+    "category": "State government",
+    "source": "https://rpsc.rajasthan.gov.in/"
+  },
+  {
+    "code": "CTET",
+    "name": "CTET",
+    "category": "Teaching",
+    "source": "https://ctet.nic.in/"
+  },
+  {
+    "code": "UGC-NET",
+    "name": "UGC NET",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "CSIR-NET",
+    "name": "CSIR NET",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "NEET-UG",
+    "name": "NEET UG",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "JEE-MAIN",
+    "name": "JEE MAIN",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "CUET-UG",
+    "name": "CUET UG",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "CUET-PG",
+    "name": "CUET PG",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/"
+  },
+  {
+    "code": "NEET-PG",
+    "name": "NEET PG",
+    "category": "Medical",
+    "source": "https://natboard.edu.in/"
+  },
+  {
+    "code": "INI-CET",
+    "name": "INI CET",
+    "category": "Medical",
+    "source": "https://www.aiimsexams.ac.in/"
+  },
+  {
+    "code": "JEE-ADVANCED",
+    "name": "JEE ADVANCED",
+    "category": "Engineering admissions",
+    "source": "https://jeeadv.ac.in/"
+  },
+  {
+    "code": "CLAT",
+    "name": "CLAT",
+    "category": "Law",
+    "source": "https://consortiumofnlus.ac.in/"
+  },
+  {
+    "code": "AILET",
+    "name": "AILET",
+    "category": "Law",
+    "source": "https://nationallawuniversitydelhi.in/"
+  },
+  {
+    "code": "GRE",
+    "name": "GRE",
+    "category": "International",
+    "source": "https://www.ets.org/"
+  },
+  {
+    "code": "TOEFL",
+    "name": "TOEFL",
+    "category": "International",
+    "source": "https://www.ets.org/"
+  },
+  {
+    "code": "GMAT",
+    "name": "GMAT",
+    "category": "International",
+    "source": "https://www.mba.com/"
+  },
+  {
+    "code": "IELTS",
+    "name": "IELTS",
+    "category": "International",
+    "source": "https://ielts.org/"
+  },
+  {
+    "code": "SAT",
+    "name": "SAT",
+    "category": "International",
+    "source": "https://satsuite.collegeboard.org/"
+  }
+]

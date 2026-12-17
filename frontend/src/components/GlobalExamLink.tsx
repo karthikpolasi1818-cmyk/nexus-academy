@@ -1,0 +1,1 @@
+export default function GlobalExamLink(){return <a href="/global-exams" className="fixed bottom-5 right-5 z-50 rounded-xl bg-cyan-700 px-4 py-3 text-white shadow-lg print:hidden">Global Exams &amp; Papers</a>}
