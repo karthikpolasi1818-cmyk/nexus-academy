@@ -42,7 +42,7 @@ export default function University(){
  <p className="text-xs font-semibold tracking-widest text-cyan-300">NEXUS ACADEMY / UNIVERSAL UNIVERSITY</p>
  <h1 style={{fontSize:"clamp(2rem,4.5vw,3.5rem)",margin:"12px 0"}}>Learn by doing. In every discipline.</h1>
  <p className="max-w-3xl text-slate-300">Choose a branch and course, complete a practical case, create project evidence and build your study plan. No account required for this workspace.</p>
- <div className="mt-5 flex flex-wrap gap-2"><Link className={link} href="/resources">Practice platforms</Link><Link className={link} href="/experience/advanced">Skills Studio</Link><Link className={link} href="/">Course explorer & AI professor</Link></div>
+ <div className="mt-5 flex flex-wrap gap-2"><Link className={link} href={"/live-labs?"+new URLSearchParams({branch:name,course:topic})}>Live Labs</Link><Link className={link} href="/resources">Practice platforms</Link><Link className={link} href="/experience/advanced">Skills Studio</Link><Link className={link} href="/">Course explorer & AI professor</Link></div>
  </section>
  <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
  {[[branches.length,"Discipline workspaces"],[branches.reduce((n,b)=>n+b.subjects.length,0),"Subject entries"],[completed+"/"+tasks.length,"Current project tasks"],[savedCount,"Saved passed knowledge checks"]].map(([n,l])=><div key={l} className={panel}><p className="text-sm text-slate-400">{l}</p><p className="mt-2 text-2xl font-bold text-cyan-300">{n}</p></div>)}
