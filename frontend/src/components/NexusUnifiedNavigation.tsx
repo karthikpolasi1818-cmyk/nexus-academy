@@ -8,7 +8,8 @@ const links = [
  {href:"/global-exams",label:"Global Exams"},
  {href:"/advanced-exams",label:"Mock Tests"},
  {href:"/ultimate",label:"Student Workspace"},
- {href:"/resources",label:"Practice Platforms"}
+ {href:"/resources",label:"Practice Platforms"},
+ {href:"/university",label:"Universal University"}
 ];
 
 export default function NexusUnifiedNavigation(){

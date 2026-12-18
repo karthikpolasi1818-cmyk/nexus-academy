@@ -1,0 +1,1989 @@
+[
+  {
+    "name": "Artificial Intelligence",
+    "department": "Artificial Intelligence",
+    "title": "Model evaluation",
+    "case": "A classifier has 80 true positives and 20 false positives. The team wants reliable positive alerts.",
+    "steps": [
+      "Compare precision and recall",
+      "construct a confusion matrix including plausible negative counts",
+      "document tradeoffs."
+    ],
+    "choices": [
+      "Precision is 80%",
+      "Precision is 20%",
+      "Precision is always 100%"
+    ],
+    "explanation": "Precision = 80/(80+20).",
+    "subjects": [
+      "Artificial intelligence fundamentals",
+      "Machine learning",
+      "Deep learning",
+      "Neural networks",
+      "Reinforcement learning",
+      "Supervised and unsupervised learning",
+      "Semi-supervised learning",
+      "Self-supervised learning",
+      "Generative AI",
+      "Large language models",
+      "Small language models",
+      "Transformers",
+      "Natural language processing",
+      "Computer vision",
+      "Speech recognition",
+      "Multimodal AI",
+      "Agentic AI",
+      "Autonomous AI agents",
+      "Multi-agent systems",
+      "Retrieval-augmented generation",
+      "Graph RAG",
+      "Model Context Protocol",
+      "Prompt engineering",
+      "Context engineering",
+      "Fine-tuning",
+      "LoRA and QLoRA",
+      "Model quantization",
+      "Model distillation",
+      "AI systems engineering",
+      "AI infrastructure",
+      "AI inference engineering",
+      "Distributed AI",
+      "Edge AI",
+      "Explainable AI",
+      "Responsible AI",
+      "AI alignment",
+      "AI safety",
+      "AI security",
+      "AI research",
+      "Artificial general intelligence concepts",
+      "AI evaluation and benchmarking"
+    ]
+  },
+  {
+    "name": "Programming Languages",
+    "department": "Programming Languages",
+    "title": "Input validation",
+    "case": "A command-line program receives invalid numeric strings and empty input.",
+    "steps": [
+      "Specify valid inputs",
+      "implement parsing in your chosen language",
+      "test valid, empty and malformed inputs."
+    ],
+    "choices": [
+      "Handle invalid input explicitly",
+      "Ignore all errors",
+      "Return a random value"
+    ],
+    "explanation": "Explicit validation makes failures predictable.",
+    "subjects": [
+      "Python",
+      "C",
+      "C++",
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Go",
+      "Kotlin",
+      "Swift",
+      "C#",
+      "PHP",
+      "Ruby",
+      "R",
+      "MATLAB",
+      "Julia",
+      "Scala",
+      "Dart",
+      "Bash",
+      "PowerShell",
+      "Assembly language",
+      "SQL",
+      "Functional programming",
+      "Object-oriented programming",
+      "Concurrent programming",
+      "Parallel programming"
+    ]
+  },
+  {
+    "name": "Software Development",
+    "department": "Software Development",
+    "title": "API contract",
+    "case": "An inventory API must prevent duplicate item creation after retries.",
+    "steps": [
+      "Design request and response schemas",
+      "implement an idempotency strategy",
+      "test duplicate requests."
+    ],
+    "choices": [
+      "Use an idempotency key",
+      "Retry with a new item ID every time",
+      "Ignore duplicate requests without checking"
+    ],
+    "explanation": "An idempotency key lets the server recognize retries.",
+    "subjects": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Angular",
+      "Vue.js",
+      "Svelte",
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "Flask",
+      "Django",
+      "Spring Boot",
+      "ASP.NET",
+      "REST APIs",
+      "GraphQL",
+      "WebSockets",
+      "Full-stack development",
+      "Frontend development",
+      "Backend development",
+      "Mobile application development",
+      "Android development",
+      "iOS development",
+      "Flutter",
+      "React Native",
+      "Desktop applications",
+      "Software testing",
+      "Software architecture",
+      "Microservices",
+      "System design",
+      "Design patterns",
+      "Clean architecture",
+      "Distributed systems"
+    ]
+  },
+  {
+    "name": "Computer Science",
+    "department": "Computer Science",
+    "title": "Algorithm selection",
+    "case": "A sorted collection of one million IDs must support lookups.",
+    "steps": [
+      "Implement linear and binary search",
+      "compare operation counts",
+      "describe sorting assumptions."
+    ],
+    "choices": [
+      "Binary search halves the range",
+      "Binary search scans every item",
+      "Linear search is logarithmic"
+    ],
+    "explanation": "Binary search uses the sorted invariant.",
+    "subjects": [
+      "Computer fundamentals",
+      "Computer architecture",
+      "Operating systems",
+      "Linux",
+      "Windows administration",
+      "Computer networking",
+      "Data structures",
+      "Algorithms",
+      "Database management systems",
+      "Compiler design",
+      "Theory of computation",
+      "Computer graphics",
+      "Distributed computing",
+      "High-performance computing",
+      "Parallel computing",
+      "Information theory",
+      "Software engineering"
+    ]
+  },
+  {
+    "name": "Data Science and Analytics",
+    "department": "Data Science and Analytics",
+    "title": "Data quality investigation",
+    "case": "A table has 1,000 records including 50 missing values in a key column.",
+    "steps": [
+      "Profile missing data",
+      "explain bias",
+      "compare justified imputation and exclusion."
+    ],
+    "choices": [
+      "Missingness is 5%",
+      "Missingness is 50%",
+      "Missingness is 0.5%"
+    ],
+    "explanation": "50 divided by 1000 is 0.05.",
+    "subjects": [
+      "Microsoft Excel",
+      "Advanced Excel",
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "Python for data analysis",
+      "R programming",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Exploratory data analysis",
+      "Data visualization",
+      "Business analytics",
+      "Predictive analytics",
+      "Prescriptive analytics",
+      "Time-series forecasting",
+      "Statistical modelling",
+      "Experimentation",
+      "A/B testing"
+    ]
+  },
+  {
+    "name": "Data Engineering",
+    "department": "Data Engineering",
+    "title": "Pipeline recovery",
+    "case": "A nightly batch fails after writing half of its records.",
+    "steps": [
+      "Design checkpoints",
+      "use stable record keys",
+      "test retries against a small synthetic CSV."
+    ],
+    "choices": [
+      "Make repeated loads idempotent",
+      "Append all rows on every retry",
+      "Delete unrelated tables"
+    ],
+    "explanation": "Idempotent loading prevents duplicates.",
+    "subjects": [
+      "ETL and ELT",
+      "Data pipelines",
+      "Apache Spark",
+      "PySpark",
+      "Apache Kafka",
+      "Apache Airflow",
+      "Hadoop",
+      "Databricks",
+      "Snowflake",
+      "Data warehouses",
+      "Data lakes",
+      "Lakehouses",
+      "Delta Lake",
+      "Apache Flink",
+      "dbt",
+      "Data governance",
+      "Data quality",
+      "Batch processing",
+      "Stream processing",
+      "Data architecture"
+    ]
+  },
+  {
+    "name": "Databases",
+    "department": "Databases",
+    "title": "Query optimization",
+    "case": "A books database has 100,000 rows and searches frequently by ISBN.",
+    "steps": [
+      "Create a sample schema",
+      "compare query plans before and after an index",
+      "record tradeoffs."
+    ],
+    "choices": [
+      "Index the frequently searched ISBN",
+      "Index random unused fields",
+      "Remove the primary key"
+    ],
+    "explanation": "A selective index can reduce scanning.",
+    "subjects": [
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "Oracle",
+      "Microsoft SQL Server",
+      "MongoDB",
+      "Redis",
+      "Cassandra",
+      "Elasticsearch",
+      "Neo4j",
+      "Vector databases",
+      "Pinecone",
+      "Weaviate",
+      "Qdrant",
+      "Chroma",
+      "pgvector",
+      "Database optimization",
+      "Database security",
+      "Database administration",
+      "Distributed databases"
+    ]
+  },
+  {
+    "name": "Cloud Computing, DevOps and MLOps",
+    "department": "Cloud Computing, DevOps and MLOps",
+    "title": "Release reliability",
+    "case": "A service returns errors immediately after deploying a new version.",
+    "steps": [
+      "Define a health check",
+      "compare deployment logs",
+      "propose a rollback and verify recovery in a local mock service."
+    ],
+    "choices": [
+      "Restore a known-good release after checking evidence",
+      "Deploy repeatedly without inspection",
+      "Disable all monitoring"
+    ],
+    "explanation": "Controlled rollback limits impact.",
+    "subjects": [
+      "AWS",
+      "Microsoft Azure",
+      "Google Cloud Platform",
+      "Cloud architecture",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Ansible",
+      "Jenkins",
+      "GitHub Actions",
+      "CI/CD",
+      "Git and GitHub",
+      "Infrastructure as code",
+      "Platform engineering",
+      "Site reliability engineering",
+      "Prometheus",
+      "Grafana",
+      "OpenTelemetry",
+      "MLflow",
+      "Kubeflow",
+      "MLOps",
+      "LLMOps",
+      "Model serving",
+      "Model monitoring",
+      "GPU infrastructure",
+      "CUDA",
+      "Cloud security",
+      "FinOps"
+    ]
+  },
+  {
+    "name": "Cybersecurity",
+    "department": "Cybersecurity",
+    "title": "Defensive log triage",
+    "case": "A synthetic login log contains several failures followed by a successful sign-in.",
+    "steps": [
+      "Review timestamps",
+      "identify unusual events",
+      "document defensive containment for a fictional system."
+    ],
+    "choices": [
+      "Investigate the suspicious sequence",
+      "Assume every failure is harmless",
+      "Publish the credentials"
+    ],
+    "explanation": "Correlation can reveal suspicious activity; do not expose secrets.",
+    "subjects": [
+      "Cybersecurity fundamentals",
+      "Ethical hacking in authorized environments",
+      "Network security",
+      "Application security",
+      "Web security",
+      "Cloud security",
+      "Cryptography",
+      "Digital forensics",
+      "Security operations",
+      "Incident response",
+      "Secure coding",
+      "Penetration testing in isolated laboratories",
+      "Identity and access management",
+      "AI security",
+      "Cybersecurity certifications preparation"
+    ]
+  },
+  {
+    "name": "Electronics and Communication Engineering",
+    "department": "Electronics and Communication Engineering",
+    "title": "Signal measurement",
+    "case": "An ideal 1 kHz sinusoid is sampled at 8 kHz.",
+    "steps": [
+      "Plot or simulate the signal",
+      "calculate samples per cycle",
+      "compare with lower sampling rates."
+    ],
+    "choices": [
+      "8 samples per cycle",
+      "1 sample per cycle",
+      "8000 samples per cycle"
+    ],
+    "explanation": "8000 / 1000 = 8.",
+    "subjects": [
+      "Basic electronics",
+      "Analog electronics",
+      "Digital electronics",
+      "Electronic devices",
+      "Network theory",
+      "Signals and systems",
+      "Digital signal processing",
+      "Communication systems",
+      "Wireless communication",
+      "Optical fiber communication",
+      "Antennas",
+      "Electromagnetic theory",
+      "Microprocessors",
+      "Microcontrollers",
+      "Embedded systems",
+      "VLSI",
+      "Verilog",
+      "SystemVerilog",
+      "FPGA",
+      "Semiconductor technology",
+      "PCB design",
+      "Arduino",
+      "ESP32",
+      "Raspberry Pi",
+      "Internet of Things",
+      "Industrial IoT"
+    ]
+  },
+  {
+    "name": "Electrical Engineering",
+    "department": "Electrical Engineering",
+    "title": "Circuit model",
+    "case": "An ideal 12 V supply is connected to a 6 ohm resistor in simulation.",
+    "steps": [
+      "Calculate current and power",
+      "simulate changing resistance",
+      "compare ideal-model outputs."
+    ],
+    "choices": [
+      "2 A",
+      "72 A",
+      "0.5 A"
+    ],
+    "explanation": "Ohm's law gives 12/6 = 2 A. Use simulation only.",
+    "subjects": [
+      "Electrical circuits",
+      "Electrical machines",
+      "Power systems",
+      "Power electronics",
+      "Control systems",
+      "Renewable energy",
+      "Smart grids",
+      "Electric vehicles",
+      "Battery management systems",
+      "Electrical safety",
+      "Industrial electrical systems"
+    ]
+  },
+  {
+    "name": "Mechanical Engineering",
+    "department": "Mechanical Engineering",
+    "title": "Motion model",
+    "case": "An ideal 2 kg object experiences a net 10 N force.",
+    "steps": [
+      "Free-body diagram",
+      "calculate acceleration",
+      "vary mass in a spreadsheet."
+    ],
+    "choices": [
+      "5 m/s²",
+      "20 m/s²",
+      "0.2 m/s²"
+    ],
+    "explanation": "F=ma gives 10/2 = 5.",
+    "subjects": [
+      "Engineering mechanics",
+      "Thermodynamics",
+      "Fluid mechanics",
+      "Heat transfer",
+      "Manufacturing",
+      "Material science",
+      "Machine design",
+      "Automobile engineering",
+      "CAD",
+      "CAM",
+      "SolidWorks",
+      "CATIA",
+      "ANSYS",
+      "Mechatronics",
+      "Industrial engineering"
+    ]
+  },
+  {
+    "name": "Civil Engineering and Architecture",
+    "department": "Civil Engineering and Architecture",
+    "title": "Scale drawing",
+    "case": "A conceptual 12 m room is drawn at 1:100 scale.",
+    "steps": [
+      "Create a scaled sketch",
+      "label dimensions",
+      "check consistency."
+    ],
+    "choices": [
+      "12 cm",
+      "120 cm",
+      "1.2 cm"
+    ],
+    "explanation": "1200 cm divided by 100 = 12 cm. Educational drawing only.",
+    "subjects": [
+      "Structural engineering",
+      "Construction management",
+      "Geotechnical engineering",
+      "Transportation engineering",
+      "Environmental engineering",
+      "Surveying",
+      "AutoCAD",
+      "Revit",
+      "BIM",
+      "Architecture",
+      "Urban planning",
+      "Sustainable construction"
+    ]
+  },
+  {
+    "name": "Robotics and Automation",
+    "department": "Robotics and Automation",
+    "title": "Robot navigation",
+    "case": "A virtual robot must follow a fixed waypoint path.",
+    "steps": [
+      "Map coordinates",
+      "design a state machine",
+      "test simulated sensor failures."
+    ],
+    "choices": [
+      "Stop safely on invalid sensor input",
+      "Ignore every sensor",
+      "Increase speed on every fault"
+    ],
+    "explanation": "Safe state transitions prevent unintended movements.",
+    "subjects": [
+      "Robotics fundamentals",
+      "Robot operating system",
+      "ROS2",
+      "Industrial robotics",
+      "Computer vision for robotics",
+      "Autonomous vehicles",
+      "Drone technology",
+      "Control engineering",
+      "PLC programming",
+      "SCADA",
+      "Industrial automation",
+      "Digital twins",
+      "Predictive maintenance"
+    ]
+  },
+  {
+    "name": "Mathematics",
+    "department": "Mathematics",
+    "title": "Function exploration",
+    "case": "A rectangle has fixed perimeter 20 units.",
+    "steps": [
+      "Write area as a function of width",
+      "graph it",
+      "locate the maximum."
+    ],
+    "choices": [
+      "A square of side 5",
+      "A rectangle of sides 1 and 9",
+      "A rectangle of sides 2 and 8"
+    ],
+    "explanation": "A= x(10-x) is maximized at x=5.",
+    "subjects": [
+      "Basic arithmetic",
+      "Algebra",
+      "Geometry",
+      "Trigonometry",
+      "Calculus",
+      "Linear algebra",
+      "Probability",
+      "Statistics",
+      "Discrete mathematics",
+      "Differential equations",
+      "Numerical methods",
+      "Optimization",
+      "Graph theory",
+      "Mathematical modelling",
+      "Engineering mathematics",
+      "Mathematics for AI and ML"
+    ]
+  },
+  {
+    "name": "Science",
+    "department": "Science",
+    "title": "Experimental design",
+    "case": "A fictional seed experiment compares two light conditions.",
+    "steps": [
+      "Specify independent and dependent variables",
+      "control watering",
+      "design a data recording sheet."
+    ],
+    "choices": [
+      "Keep watering consistent",
+      "Change all variables simultaneously",
+      "Record only favorable results"
+    ],
+    "explanation": "Controlled variables improve interpretability.",
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Astronomy",
+      "Astrophysics",
+      "Environmental science",
+      "Biotechnology",
+      "Genetics",
+      "Microbiology",
+      "Quantum physics",
+      "Material science",
+      "Nanotechnology",
+      "Earth science",
+      "Space science"
+    ]
+  },
+  {
+    "name": "Medicine and Healthcare",
+    "department": "Medicine and Healthcare",
+    "title": "Evidence literacy",
+    "case": "A fictional health education poster makes a strong claim without sources.",
+    "steps": [
+      "Identify the claim",
+      "compare credible educational references",
+      "document limitations without giving patient advice."
+    ],
+    "choices": [
+      "Seek reliable evidence before accepting the claim",
+      "Treat a testimonial as proof",
+      "Invent patient data"
+    ],
+    "explanation": "Evidence quality matters; this is not clinical training.",
+    "subjects": [
+      "Anatomy",
+      "Physiology",
+      "Biochemistry",
+      "Pathology",
+      "Pharmacology",
+      "Microbiology",
+      "Nursing",
+      "Public health",
+      "Nutrition",
+      "Medical terminology",
+      "Healthcare management",
+      "Medical informatics",
+      "Biomedical engineering",
+      "AI in healthcare",
+      "Medical research methodology"
+    ]
+  },
+  {
+    "name": "Business and Management",
+    "department": "Business and Management",
+    "title": "Process improvement",
+    "case": "A fictional help desk takes 8 days to resolve requests.",
+    "steps": [
+      "Map the workflow",
+      "identify bottlenecks",
+      "design a measurable improvement experiment."
+    ],
+    "choices": [
+      "Measure baseline and results",
+      "Change all processes without measuring",
+      "Hide unresolved requests"
+    ],
+    "explanation": "A baseline makes improvements measurable.",
+    "subjects": [
+      "Business administration",
+      "MBA subjects",
+      "Entrepreneurship",
+      "Startup development",
+      "Product management",
+      "Project management",
+      "Human resource management",
+      "Operations management",
+      "Supply chain management",
+      "Business strategy",
+      "Business communication",
+      "Leadership",
+      "Consulting",
+      "Agile",
+      "Scrum"
+    ]
+  },
+  {
+    "name": "Finance, Accounting and Economics",
+    "department": "Finance, Accounting and Economics",
+    "title": "Bookkeeping",
+    "case": "A fictional store has revenue 1000 and expenses 700 in arbitrary units.",
+    "steps": [
+      "Create a simple ledger",
+      "calculate operating surplus",
+      "reconcile totals."
+    ],
+    "choices": [
+      "300 units",
+      "1700 units",
+      "700 units"
+    ],
+    "explanation": "Revenue minus expenses equals 300; educational data only.",
+    "subjects": [
+      "Financial accounting",
+      "Management accounting",
+      "Cost accounting",
+      "Corporate finance",
+      "Banking",
+      "Economics",
+      "Microeconomics",
+      "Macroeconomics",
+      "Taxation",
+      "Financial modelling",
+      "Financial markets",
+      "Stock market education",
+      "Portfolio management",
+      "Risk management",
+      "FinTech",
+      "Quantitative finance",
+      "Personal finance",
+      "Financial literacy"
+    ]
+  },
+  {
+    "name": "Marketing and Sales",
+    "department": "Marketing and Sales",
+    "title": "Campaign analytics",
+    "case": "A mock campaign has 1000 impressions and 40 clicks.",
+    "steps": [
+      "Calculate click-through rate",
+      "define an A/B test",
+      "report limitations."
+    ],
+    "choices": [
+      "4%",
+      "40%",
+      "0.4%"
+    ],
+    "explanation": "40/1000 × 100 = 4%.",
+    "subjects": [
+      "Digital marketing",
+      "Search engine optimization",
+      "Search engine marketing",
+      "Social media marketing",
+      "Content marketing",
+      "Email marketing",
+      "Advertising",
+      "Branding",
+      "E-commerce",
+      "Sales management",
+      "Market research",
+      "Customer relationship management",
+      "Marketing analytics"
+    ]
+  },
+  {
+    "name": "Design and Creative Arts",
+    "department": "Design and Creative Arts",
+    "title": "Accessible interface",
+    "case": "A fictional library app has ambiguous icons and low contrast.",
+    "steps": [
+      "Sketch alternatives",
+      "add readable labels",
+      "test keyboard navigation."
+    ],
+    "choices": [
+      "Provide accessible labels",
+      "Use color as the only signal",
+      "Remove all focus indicators"
+    ],
+    "explanation": "Labels and keyboard focus aid accessibility.",
+    "subjects": [
+      "UI design",
+      "UX design",
+      "Graphic design",
+      "Figma",
+      "Adobe Photoshop",
+      "Illustrator",
+      "Blender",
+      "3D modelling",
+      "Animation",
+      "Motion graphics",
+      "Photography",
+      "Video editing",
+      "Cinematography",
+      "Visual storytelling",
+      "Interior design",
+      "Fashion design"
+    ]
+  },
+  {
+    "name": "Game Development",
+    "department": "Game Development",
+    "title": "Gameplay balancing",
+    "case": "An original game has a level that most playtesters cannot complete.",
+    "steps": [
+      "Define success criteria",
+      "adjust one parameter",
+      "collect new playtest data."
+    ],
+    "choices": [
+      "Compare completion rates before and after",
+      "Change everything simultaneously",
+      "Remove all player feedback"
+    ],
+    "explanation": "Controlled changes support useful playtests.",
+    "subjects": [
+      "Game design",
+      "Unity",
+      "Unreal Engine",
+      "Godot",
+      "C# game development",
+      "C++ game development",
+      "Game physics",
+      "Game AI",
+      "Multiplayer systems",
+      "2D games",
+      "3D games",
+      "AR and VR development"
+    ]
+  },
+  {
+    "name": "Law and Governance",
+    "department": "Law and Governance",
+    "title": "Source analysis",
+    "case": "A mock legal memo cites only an anonymous forum.",
+    "steps": [
+      "Identify relevant jurisdiction",
+      "locate primary official sources",
+      "separate facts from interpretation."
+    ],
+    "choices": [
+      "Check primary legal sources",
+      "Treat a forum as binding law",
+      "Invent citations"
+    ],
+    "explanation": "Primary sources support verifiable legal research; not legal advice.",
+    "subjects": [
+      "Legal fundamentals",
+      "Constitutional law",
+      "Corporate law",
+      "Criminal law",
+      "Civil law",
+      "Intellectual property",
+      "Cyber law",
+      "International law",
+      "Public administration",
+      "Public policy",
+      "Legal research",
+      "Legal writing"
+    ]
+  },
+  {
+    "name": "Languages",
+    "department": "Languages",
+    "title": "Communication skills",
+    "case": "Translate a fictional customer inquiry into your target language.",
+    "steps": [
+      "Write a translation",
+      "compare register and meaning",
+      "revise ambiguous phrases."
+    ],
+    "choices": [
+      "Preserve meaning and appropriate register",
+      "Translate every word mechanically",
+      "Omit unfamiliar sentences"
+    ],
+    "explanation": "Context and register matter for communication.",
+    "subjects": [
+      "English",
+      "Telugu",
+      "Hindi",
+      "Tamil",
+      "Kannada",
+      "Malayalam",
+      "Sanskrit",
+      "French",
+      "German",
+      "Spanish",
+      "Japanese",
+      "Korean",
+      "Mandarin",
+      "Arabic",
+      "Russian",
+      "Italian",
+      "Portuguese",
+      "Other languages through an extensible language catalog"
+    ]
+  },
+  {
+    "name": "Humanities and Social Sciences",
+    "department": "Humanities and Social Sciences",
+    "title": "Source reliability",
+    "case": "Two historical accounts describe the same fictional event differently.",
+    "steps": [
+      "Compare authors and context",
+      "identify corroboration",
+      "explain uncertainty."
+    ],
+    "choices": [
+      "Evaluate provenance and evidence",
+      "Accept the longer account automatically",
+      "Invent missing documents"
+    ],
+    "explanation": "Source criticism considers perspective and evidence.",
+    "subjects": [
+      "History",
+      "Geography",
+      "Political science",
+      "Sociology",
+      "Psychology",
+      "Philosophy",
+      "Anthropology",
+      "International relations",
+      "Literature",
+      "Ethics",
+      "Journalism",
+      "Mass communication",
+      "Cultural studies"
+    ]
+  },
+  {
+    "name": "School Education",
+    "department": "School Education",
+    "title": "Learning demonstration",
+    "case": "Choose a concept from your current school subject and explain it to a classmate.",
+    "steps": [
+      "Create an example",
+      "design a short quiz",
+      "correct misconceptions."
+    ],
+    "choices": [
+      "Check understanding with an example",
+      "Memorize without understanding",
+      "Skip all explanations"
+    ],
+    "explanation": "Examples and feedback reveal comprehension.",
+    "subjects": [
+      "Kindergarten through Class 12",
+      "CBSE",
+      "ICSE",
+      "State boards",
+      "International curricula",
+      "Mathematics",
+      "Science",
+      "Social studies",
+      "English",
+      "Computer science",
+      "Environmental studies",
+      "Chapter-wise explanations",
+      "Homework assistance",
+      "Age-appropriate practice examinations"
+    ]
+  },
+  {
+    "name": "Competitive Examinations",
+    "department": "Competitive Examinations",
+    "title": "Timed reasoning",
+    "case": "A fictional test contains 20 questions and allows 40 minutes.",
+    "steps": [
+      "Set a time budget",
+      "attempt a self-made practice set",
+      "review errors."
+    ],
+    "choices": [
+      "Average 2 minutes per question",
+      "Average 40 minutes per question",
+      "Average 20 minutes per question"
+    ],
+    "explanation": "40/20 = 2 minutes; this is not an official exam.",
+    "subjects": [
+      "JEE Main",
+      "JEE Advanced",
+      "NEET",
+      "GATE",
+      "UPSC",
+      "SSC",
+      "CAT",
+      "GMAT",
+      "GRE",
+      "IELTS",
+      "TOEFL",
+      "SAT",
+      "Banking examinations",
+      "Government examinations",
+      "Campus placements",
+      "Aptitude",
+      "Logical reasoning",
+      "Verbal ability",
+      "Quantitative aptitude"
+    ]
+  },
+  {
+    "name": "Research and Innovation",
+    "department": "Research and Innovation",
+    "title": "Reproducible research",
+    "case": "A fictional study reports a result without describing its method.",
+    "steps": [
+      "Design a protocol",
+      "specify data and variables",
+      "draft a reproducibility checklist."
+    ],
+    "choices": [
+      "Document methods and assumptions",
+      "Report only positive findings",
+      "Invent raw observations"
+    ],
+    "explanation": "Reproducibility requires transparent methods.",
+    "subjects": [
+      "Research methodology",
+      "Literature reviews",
+      "Academic writing",
+      "Scientific experimentation",
+      "Hypothesis development",
+      "Statistical testing",
+      "Research paper analysis",
+      "Citation management",
+      "LaTeX",
+      "Research ethics",
+      "Patent fundamentals",
+      "Reproducible research"
+    ]
+  },
+  {
+    "name": "Personal and Professional Development",
+    "department": "Personal and Professional Development",
+    "title": "Workplace communication",
+    "case": "A colleague reports an ambiguous project deadline.",
+    "steps": [
+      "Draft a clarification",
+      "summarize agreements",
+      "create a task plan."
+    ],
+    "choices": [
+      "Confirm scope and deadline",
+      "Assume the deadline",
+      "Ignore the message"
+    ],
+    "explanation": "Clear commitments reduce confusion.",
+    "subjects": [
+      "Communication skills",
+      "Public speaking",
+      "Personality development",
+      "Leadership",
+      "Time management",
+      "Productivity",
+      "Critical thinking",
+      "Problem-solving",
+      "Decision-making",
+      "Negotiation",
+      "Resume writing",
+      "Interview preparation",
+      "Career development"
+    ]
+  },
+  {
+    "name": "Agriculture and Environmental Studies",
+    "department": "Agriculture and Environmental Studies",
+    "title": "Resource monitoring",
+    "case": "A fictional farm records 100 units of water use before and 80 after a change.",
+    "steps": [
+      "Compute reduction",
+      "design a monitoring log",
+      "discuss other variables."
+    ],
+    "choices": [
+      "20% reduction",
+      "80% reduction",
+      "25% reduction"
+    ],
+    "explanation": "(100-80)/100 = 20%.",
+    "subjects": [
+      "Agricultural science",
+      "Soil science",
+      "Crop management",
+      "Smart farming",
+      "Precision agriculture",
+      "Agricultural technology",
+      "Sustainable development",
+      "Climate science",
+      "Renewable energy",
+      "Environmental management"
+    ]
+  },
+  {
+    "name": "Music and Performing Arts",
+    "department": "Music and Performing Arts",
+    "title": "Rhythm practice",
+    "case": "An original exercise uses 4/4 time and quarter notes.",
+    "steps": [
+      "Clap four beats",
+      "create an original four-bar pattern",
+      "record a reflection."
+    ],
+    "choices": [
+      "Four quarter-note beats per bar",
+      "Three quarter-note beats per bar",
+      "Eight quarter-note beats per bar"
+    ],
+    "explanation": "4/4 indicates four quarter-note beats per bar.",
+    "subjects": [
+      "Music theory",
+      "Singing",
+      "Guitar",
+      "Piano",
+      "Musical instruments",
+      "Music production",
+      "Audio engineering",
+      "Dance",
+      "Theatre",
+      "Acting",
+      "Performing arts"
+    ]
+  },
+  {
+    "name": "Vocational and Practical Skills",
+    "department": "Vocational and Practical Skills",
+    "title": "Work order planning",
+    "case": "A fictional maintenance request lacks a task description.",
+    "steps": [
+      "Identify missing details",
+      "prepare a work order",
+      "list safety checks for qualified supervision."
+    ],
+    "choices": [
+      "Clarify the task before work",
+      "Start without knowing the task",
+      "Bypass protective procedures"
+    ],
+    "explanation": "Planning and supervision reduce avoidable risks.",
+    "subjects": [
+      "Automotive maintenance",
+      "Electrical maintenance",
+      "Plumbing",
+      "Carpentry",
+      "Welding theory",
+      "Culinary arts",
+      "Hospitality",
+      "Logistics",
+      "Retail management",
+      "Workplace safety",
+      "Industrial maintenance"
+    ]
+  },
+  {
+    "name": "Emerging and Future Technologies",
+    "department": "Emerging and Future Technologies",
+    "title": "Technology evaluation",
+    "case": "A team proposes a fashionable technology without a clear use case.",
+    "steps": [
+      "Compare alternatives",
+      "create a small proof of concept",
+      "record constraints."
+    ],
+    "choices": [
+      "Evaluate against measurable needs",
+      "Choose hype alone",
+      "Ignore resource limits"
+    ],
+    "explanation": "A proof of concept tests fit with requirements.",
+    "subjects": [
+      "Quantum computing",
+      "Blockchain",
+      "Web3",
+      "Augmented reality",
+      "Virtual reality",
+      "Spatial computing",
+      "Digital twins",
+      "Edge computing",
+      "Neuromorphic computing",
+      "Human-computer interaction",
+      "Brain-computer interfaces",
+      "Sustainable technology",
+      "Advanced computing architectures"
+    ]
+  },
+  {
+    "name": "Chemical Engineering",
+    "department": "Mechanical Engineering",
+    "title": "Material balance",
+    "case": "A simulated vessel receives 100 mass units and releases 80 with no reaction.",
+    "steps": [
+      "Draw a system boundary",
+      "calculate accumulation",
+      "document assumptions."
+    ],
+    "choices": [
+      "20 units accumulate",
+      "180 units accumulate",
+      "80 units accumulate"
+    ],
+    "explanation": "Input minus output equals accumulation.",
+    "subjects": [
+      "Chemical Engineering",
+      "Material balance"
+    ]
+  },
+  {
+    "name": "Aerospace Engineering",
+    "department": "Mechanical Engineering",
+    "title": "Flight data analysis",
+    "case": "A fictional flight simulator records 120 km traveled in 2 hours.",
+    "steps": [
+      "Plot distance and time",
+      "calculate average speed",
+      "discuss model limits."
+    ],
+    "choices": [
+      "60 km/h",
+      "240 km/h",
+      "30 km/h"
+    ],
+    "explanation": "Distance divided by time gives 60 km/h.",
+    "subjects": [
+      "Aerospace Engineering",
+      "Flight data analysis"
+    ]
+  },
+  {
+    "name": "Automobile Engineering",
+    "department": "Mechanical Engineering",
+    "title": "Vehicle efficiency dataset",
+    "case": "A synthetic electric vehicle uses 18 kWh over 100 km.",
+    "steps": [
+      "Compare synthetic trips",
+      "compute consumption per km",
+      "document conditions."
+    ],
+    "choices": [
+      "0.18 kWh/km",
+      "18 kWh/km",
+      "1800 kWh/km"
+    ],
+    "explanation": "18/100 = 0.18.",
+    "subjects": [
+      "Automobile Engineering",
+      "Vehicle efficiency dataset"
+    ]
+  },
+  {
+    "name": "Biomedical Engineering",
+    "department": "Electronics and Communication Engineering",
+    "title": "Signal data integrity",
+    "case": "A fictional sensor stream has missing timestamps.",
+    "steps": [
+      "Mark missing observations",
+      "plot synthetic samples",
+      "explain why data quality matters."
+    ],
+    "choices": [
+      "Flag missing measurements",
+      "Invent measurements as real",
+      "Remove timestamps entirely"
+    ],
+    "explanation": "Missingness must be traceable; not clinical use.",
+    "subjects": [
+      "Biomedical Engineering",
+      "Signal data integrity"
+    ]
+  },
+  {
+    "name": "Biotechnology",
+    "department": "Science",
+    "title": "Literature comparison",
+    "case": "Two hypothetical studies report different outcomes for the same conceptual research question.",
+    "steps": [
+      "Compare methods",
+      "define controls",
+      "draft an evidence table using public literature."
+    ],
+    "choices": [
+      "Compare methods and controls",
+      "Choose the more exciting result",
+      "Ignore sample limitations"
+    ],
+    "explanation": "Study design affects interpretation.",
+    "subjects": [
+      "Biotechnology",
+      "Literature comparison"
+    ]
+  },
+  {
+    "name": "Physics",
+    "department": "Science",
+    "title": "Motion graph",
+    "case": "An ideal object travels at constant 3 m/s for 5 s.",
+    "steps": [
+      "Plot distance versus time",
+      "calculate displacement",
+      "compare another speed."
+    ],
+    "choices": [
+      "15 m",
+      "8 m",
+      "1.67 m"
+    ],
+    "explanation": "Distance = speed × time.",
+    "subjects": [
+      "Physics",
+      "Motion graph"
+    ]
+  },
+  {
+    "name": "Chemistry",
+    "department": "Science",
+    "title": "Conservation of mass",
+    "case": "A closed fictional system has 10 g and 15 g of inputs without loss.",
+    "steps": [
+      "Draw the closed boundary",
+      "calculate total mass",
+      "explain conservation."
+    ],
+    "choices": [
+      "25 g",
+      "5 g",
+      "150 g"
+    ],
+    "explanation": "Mass is conserved in the ideal closed example.",
+    "subjects": [
+      "Chemistry",
+      "Conservation of mass"
+    ]
+  },
+  {
+    "name": "Statistics",
+    "department": "Mathematics",
+    "title": "Sampling",
+    "case": "A convenience sample contains only volunteers from one class.",
+    "steps": [
+      "Describe the target population",
+      "identify bias",
+      "propose improved recruitment."
+    ],
+    "choices": [
+      "The sample may be biased",
+      "It is automatically representative",
+      "Sample size eliminates all bias"
+    ],
+    "explanation": "Selection affects representativeness.",
+    "subjects": [
+      "Statistics",
+      "Sampling"
+    ]
+  },
+  {
+    "name": "Nursing",
+    "department": "Medicine and Healthcare",
+    "title": "Documentation literacy",
+    "case": "A fictional classroom handover note contains unclear abbreviations.",
+    "steps": [
+      "Identify ambiguity",
+      "rewrite in clear neutral language",
+      "list questions for a qualified instructor."
+    ],
+    "choices": [
+      "Clarify unclear information",
+      "Invent missing observations",
+      "Remove all context"
+    ],
+    "explanation": "Accurate clear communication matters; not a clinical procedure.",
+    "subjects": [
+      "Nursing",
+      "Documentation literacy"
+    ]
+  },
+  {
+    "name": "Pharmacy",
+    "department": "Medicine and Healthcare",
+    "title": "Evidence source evaluation",
+    "case": "Two fictional medicine information leaflets disagree.",
+    "steps": [
+      "Compare publication dates and official source authority",
+      "Create a comparison table of authorship, date and evidence quality",
+      "document questions for a pharmacist."
+    ],
+    "choices": [
+      "Consult reliable official evidence",
+      "Choose by packaging",
+      "Invent dosage advice"
+    ],
+    "explanation": "Source quality is essential; no patient treatment advice.",
+    "subjects": [
+      "Pharmacy",
+      "Evidence source evaluation"
+    ]
+  },
+  {
+    "name": "Dentistry",
+    "department": "Medicine and Healthcare",
+    "title": "Anatomy learning",
+    "case": "A fictional diagram of a tooth has unlabeled structures.",
+    "steps": [
+      "Review authoritative educational anatomy",
+      "label diagram",
+      "list areas needing review."
+    ],
+    "choices": [
+      "Verify labels against educational sources",
+      "Guess all labels",
+      "Use invented anatomy"
+    ],
+    "explanation": "Reliable references support anatomical learning.",
+    "subjects": [
+      "Dentistry",
+      "Anatomy learning"
+    ]
+  },
+  {
+    "name": "Veterinary Science",
+    "department": "Medicine and Healthcare",
+    "title": "Animal observation records",
+    "case": "A fictional animal study has inconsistent observation notes.",
+    "steps": [
+      "Create a standardized log",
+      "compare missing fields",
+      "discuss limitations with an instructor."
+    ],
+    "choices": [
+      "Record observations consistently",
+      "Invent observations",
+      "Erase inconsistent records"
+    ],
+    "explanation": "Consistent records improve evidence quality; not veterinary advice.",
+    "subjects": [
+      "Veterinary Science",
+      "Animal observation records"
+    ]
+  },
+  {
+    "name": "Geology",
+    "department": "Science",
+    "title": "Map interpretation",
+    "case": "A fictional map uses a 1:50,000 scale.",
+    "steps": [
+      "Measure a 2 cm line",
+      "convert to ground distance",
+      "annotate assumptions."
+    ],
+    "choices": [
+      "1 km",
+      "10 km",
+      "100 m"
+    ],
+    "explanation": "2 cm × 50,000 = 100,000 cm = 1 km.",
+    "subjects": [
+      "Geology",
+      "Map interpretation"
+    ]
+  },
+  {
+    "name": "Commerce",
+    "department": "Finance, Accounting and Economics",
+    "title": "Inventory accounting",
+    "case": "A mock shop starts with 40 items, receives 20 and sells 15.",
+    "steps": [
+      "Build an inventory sheet",
+      "reconcile closing balance",
+      "explain discrepancies."
+    ],
+    "choices": [
+      "45 items",
+      "75 items",
+      "5 items"
+    ],
+    "explanation": "40+20-15=45.",
+    "subjects": [
+      "Commerce",
+      "Inventory accounting"
+    ]
+  },
+  {
+    "name": "Economics",
+    "department": "Finance, Accounting and Economics",
+    "title": "Opportunity cost",
+    "case": "A mock team can spend one afternoon on either research or editing.",
+    "steps": [
+      "Describe alternatives",
+      "define opportunity cost",
+      "compare constraints."
+    ],
+    "choices": [
+      "Value of the foregone alternative",
+      "Money spent only",
+      "All past costs"
+    ],
+    "explanation": "Opportunity cost concerns the next best alternative.",
+    "subjects": [
+      "Economics",
+      "Opportunity cost"
+    ]
+  },
+  {
+    "name": "Finance",
+    "department": "Finance, Accounting and Economics",
+    "title": "Financial literacy",
+    "case": "A fictional budget has 500 income units and 350 spending units.",
+    "steps": [
+      "Categorize fictional cash flows",
+      "calculate difference",
+      "explain assumptions."
+    ],
+    "choices": [
+      "150 units",
+      "850 units",
+      "350 units"
+    ],
+    "explanation": "500-350 = 150; educational example only.",
+    "subjects": [
+      "Finance",
+      "Financial literacy"
+    ]
+  },
+  {
+    "name": "Human Resources",
+    "department": "Business and Management",
+    "title": "Fair interview process",
+    "case": "A fictional hiring team uses inconsistent questions for similar roles.",
+    "steps": [
+      "Design a role-relevant rubric",
+      "standardize questions",
+      "discuss potential bias."
+    ],
+    "choices": [
+      "Use consistent job-related criteria",
+      "Use unrelated personal traits",
+      "Change the rubric after interviews"
+    ],
+    "explanation": "Consistent criteria improve comparability.",
+    "subjects": [
+      "Human Resources",
+      "Fair interview process"
+    ]
+  },
+  {
+    "name": "Political Science",
+    "department": "Humanities and Social Sciences",
+    "title": "Policy analysis",
+    "case": "Two fictional policy options have different stakeholder impacts.",
+    "steps": [
+      "Identify stakeholders",
+      "compare stated assumptions",
+      "prepare a neutral briefing."
+    ],
+    "choices": [
+      "Compare evidence and tradeoffs",
+      "Ignore affected groups",
+      "Invent outcomes"
+    ],
+    "explanation": "Policy analysis should expose assumptions.",
+    "subjects": [
+      "Political Science",
+      "Policy analysis"
+    ]
+  },
+  {
+    "name": "History",
+    "department": "Humanities and Social Sciences",
+    "title": "Timeline analysis",
+    "case": "Three fictional source documents have conflicting dates.",
+    "steps": [
+      "Build a timeline",
+      "compare provenance",
+      "note unresolved gaps."
+    ],
+    "choices": [
+      "Mark uncertainty",
+      "Invent missing dates",
+      "Assume all dates agree"
+    ],
+    "explanation": "Historical evidence can have unresolved discrepancies.",
+    "subjects": [
+      "History",
+      "Timeline analysis"
+    ]
+  },
+  {
+    "name": "Geography",
+    "department": "Humanities and Social Sciences",
+    "title": "Spatial representation",
+    "case": "A fictional town map shows schools and transport stops.",
+    "steps": [
+      "Create a legend",
+      "compare proximity",
+      "explain map limitations."
+    ],
+    "choices": [
+      "Define scale and legend",
+      "Ignore scale",
+      "Hide all symbols"
+    ],
+    "explanation": "Scale and legend communicate spatial information.",
+    "subjects": [
+      "Geography",
+      "Spatial representation"
+    ]
+  },
+  {
+    "name": "Psychology",
+    "department": "Humanities and Social Sciences",
+    "title": "Study design literacy",
+    "case": "A fictional questionnaire asks leading questions.",
+    "steps": [
+      "Rewrite neutral items",
+      "identify bias",
+      "outline voluntary consent."
+    ],
+    "choices": [
+      "Use neutral questions",
+      "Pressure participants",
+      "Treat correlation as diagnosis"
+    ],
+    "explanation": "Neutral items reduce response bias; not diagnosis.",
+    "subjects": [
+      "Psychology",
+      "Study design literacy"
+    ]
+  },
+  {
+    "name": "Sociology",
+    "department": "Humanities and Social Sciences",
+    "title": "Survey interpretation",
+    "case": "A fictional community survey oversamples one neighborhood.",
+    "steps": [
+      "Compare sample and population",
+      "flag bias",
+      "redesign sampling."
+    ],
+    "choices": [
+      "Report sampling limitations",
+      "Claim universal results",
+      "Discard inconvenient responses"
+    ],
+    "explanation": "Sampling affects generalizability.",
+    "subjects": [
+      "Sociology",
+      "Survey interpretation"
+    ]
+  },
+  {
+    "name": "Philosophy",
+    "department": "Humanities and Social Sciences",
+    "title": "Argument analysis",
+    "case": "A fictional essay states a conclusion without supporting premises.",
+    "steps": [
+      "Extract claims",
+      "identify assumptions",
+      "formulate a counterargument."
+    ],
+    "choices": [
+      "Evaluate premises and inference",
+      "Accept the conclusion by popularity",
+      "Replace reasons with insults"
+    ],
+    "explanation": "Reasoned arguments need support.",
+    "subjects": [
+      "Philosophy",
+      "Argument analysis"
+    ]
+  },
+  {
+    "name": "Education",
+    "department": "School Education",
+    "title": "Lesson design",
+    "case": "A fictional classroom has learners with differing prior knowledge.",
+    "steps": [
+      "Define an objective",
+      "plan differentiated practice",
+      "create an exit ticket."
+    ],
+    "choices": [
+      "Align assessment with the objective",
+      "Assess unrelated trivia",
+      "Ignore prior knowledge"
+    ],
+    "explanation": "Aligned assessment measures intended learning.",
+    "subjects": [
+      "Education",
+      "Lesson design"
+    ]
+  },
+  {
+    "name": "Architecture",
+    "department": "Civil Engineering and Architecture",
+    "title": "Conceptual layout",
+    "case": "A fictional reading room needs seating and a circulation route.",
+    "steps": [
+      "Draft a scale plan",
+      "annotate paths",
+      "review access with a qualified instructor."
+    ],
+    "choices": [
+      "Plan clear circulation",
+      "Block exits in the sketch",
+      "Ignore user needs"
+    ],
+    "explanation": "Circulation affects usability; conceptual exercise only.",
+    "subjects": [
+      "Architecture",
+      "Conceptual layout"
+    ]
+  },
+  {
+    "name": "Interior Design",
+    "department": "Design and Creative Arts",
+    "title": "Spatial planning",
+    "case": "A fictional studio room has limited floor space.",
+    "steps": [
+      "Measure a mock room",
+      "design two layouts",
+      "compare usability."
+    ],
+    "choices": [
+      "Compare layouts against requirements",
+      "Select furniture before measuring",
+      "Ignore circulation"
+    ],
+    "explanation": "Measurements and user needs guide layouts.",
+    "subjects": [
+      "Interior Design",
+      "Spatial planning"
+    ]
+  },
+  {
+    "name": "Fashion Design",
+    "department": "Design and Creative Arts",
+    "title": "Design brief",
+    "case": "A fictional client needs a garment for a defined occasion.",
+    "steps": [
+      "Create mood boards with original sketches",
+      "specify material properties",
+      "annotate constraints."
+    ],
+    "choices": [
+      "Match design to the brief",
+      "Copy a protected design",
+      "Ignore intended use"
+    ],
+    "explanation": "Constraints guide original design.",
+    "subjects": [
+      "Fashion Design",
+      "Design brief"
+    ]
+  },
+  {
+    "name": "Graphic Design",
+    "department": "Design and Creative Arts",
+    "title": "Information hierarchy",
+    "case": "A fictional event poster has unclear titles and crowded text.",
+    "steps": [
+      "Make original variations",
+      "compare hierarchy and readability",
+      "collect feedback."
+    ],
+    "choices": [
+      "Prioritize key information",
+      "Use random font sizes",
+      "Remove all contrast"
+    ],
+    "explanation": "Hierarchy helps readers locate key information.",
+    "subjects": [
+      "Graphic Design",
+      "Information hierarchy"
+    ]
+  },
+  {
+    "name": "Animation and VFX",
+    "department": "Design and Creative Arts",
+    "title": "Motion storyboard",
+    "case": "An original scene depicts a bouncing ball.",
+    "steps": [
+      "Create a storyboard",
+      "plan timing and spacing",
+      "export a short original animation."
+    ],
+    "choices": [
+      "Use changed spacing to convey acceleration",
+      "Make every frame unrelated",
+      "Ignore timing"
+    ],
+    "explanation": "Spacing and timing communicate movement.",
+    "subjects": [
+      "Animation and VFX",
+      "Motion storyboard"
+    ]
+  },
+  {
+    "name": "Journalism",
+    "department": "Humanities and Social Sciences",
+    "title": "Verification workflow",
+    "case": "A fictional tip contains an unverified claim.",
+    "steps": [
+      "Identify corroborating sources",
+      "draft interview questions",
+      "distinguish verified facts."
+    ],
+    "choices": [
+      "Corroborate independently",
+      "Publish rumor as fact",
+      "Invent quotes"
+    ],
+    "explanation": "Verification supports accuracy.",
+    "subjects": [
+      "Journalism",
+      "Verification workflow"
+    ]
+  },
+  {
+    "name": "Fine Arts",
+    "department": "Design and Creative Arts",
+    "title": "Composition exercise",
+    "case": "Create an original still life with three everyday objects.",
+    "steps": [
+      "Sketch three arrangements",
+      "choose lighting",
+      "explain composition."
+    ],
+    "choices": [
+      "Compare focal point and balance",
+      "Trace a protected artwork",
+      "Ignore composition"
+    ],
+    "explanation": "Composition directs attention.",
+    "subjects": [
+      "Fine Arts",
+      "Composition exercise"
+    ]
+  },
+  {
+    "name": "Hospitality",
+    "department": "Business and Management",
+    "title": "Service workflow",
+    "case": "A fictional hotel has a long check-in queue.",
+    "steps": [
+      "Map arrivals and service steps",
+      "propose changes",
+      "compare simulated wait times."
+    ],
+    "choices": [
+      "Measure waiting and service times",
+      "Ignore queue length",
+      "Promise zero wait without evidence"
+    ],
+    "explanation": "Measurement shows bottlenecks.",
+    "subjects": [
+      "Hospitality",
+      "Service workflow"
+    ]
+  },
+  {
+    "name": "Tourism",
+    "department": "Business and Management",
+    "title": "Itinerary planning",
+    "case": "A fictional visitor has limited time and accessibility needs.",
+    "steps": [
+      "Build a conceptual itinerary",
+      "estimate time",
+      "identify information to verify."
+    ],
+    "choices": [
+      "Respect constraints and access needs",
+      "Assume all venues are open",
+      "Ignore travel time"
+    ],
+    "explanation": "Practical planning requires constraints and verification.",
+    "subjects": [
+      "Tourism",
+      "Itinerary planning"
+    ]
+  },
+  {
+    "name": "Aviation",
+    "department": "Mechanical Engineering",
+    "title": "Schedule analysis",
+    "case": "A fictional ground-operation timeline has overlapping tasks.",
+    "steps": [
+      "Draw a dependency chart",
+      "identify conflicts",
+      "document assumptions."
+    ],
+    "choices": [
+      "Resolve conflicts in the simulated schedule",
+      "Ignore task dependencies",
+      "Apply unverified instructions to real aircraft"
+    ],
+    "explanation": "This is a planning exercise, not flight instruction.",
+    "subjects": [
+      "Aviation",
+      "Schedule analysis"
+    ]
+  },
+  {
+    "name": "Marine Engineering",
+    "department": "Mechanical Engineering",
+    "title": "Conceptual efficiency",
+    "case": "A simulated system uses 100 energy units and produces 60 useful units.",
+    "steps": [
+      "Calculate efficiency",
+      "compare model cases",
+      "discuss losses."
+    ],
+    "choices": [
+      "60%",
+      "40%",
+      "160%"
+    ],
+    "explanation": "Useful output divided by input = 60%.",
+    "subjects": [
+      "Marine Engineering",
+      "Conceptual efficiency"
+    ]
+  },
+  {
+    "name": "Logistics",
+    "department": "Business and Management",
+    "title": "Warehouse simulation",
+    "case": "A fictional warehouse receives 100 packages and dispatches 70.",
+    "steps": [
+      "Create a flow sheet",
+      "compute backlog",
+      "compare capacity alternatives."
+    ],
+    "choices": [
+      "30 packages remain",
+      "170 packages remain",
+      "70 packages remain"
+    ],
+    "explanation": "100-70=30.",
+    "subjects": [
+      "Logistics",
+      "Warehouse simulation"
+    ]
+  },
+  {
+    "name": "Entrepreneurship",
+    "department": "Business and Management",
+    "title": "Customer discovery",
+    "case": "A fictional startup has an untested product idea.",
+    "steps": [
+      "Write assumptions",
+      "draft interview questions",
+      "define a small validation experiment."
+    ],
+    "choices": [
+      "Test assumptions before scaling",
+      "Treat opinions as guaranteed sales",
+      "Invent customers"
+    ],
+    "explanation": "Evidence helps evaluate assumptions.",
+    "subjects": [
+      "Entrepreneurship",
+      "Customer discovery"
+    ]
+  },
+  {
+    "name": "Sports Science",
+    "department": "Science",
+    "title": "Performance data literacy",
+    "case": "A synthetic training log records session duration and distance.",
+    "steps": [
+      "Plot observations",
+      "calculate average pace",
+      "discuss measurement limits."
+    ],
+    "choices": [
+      "Report observed data and uncertainty",
+      "Diagnose athletes from the log",
+      "Invent results"
+    ],
+    "explanation": "Data interpretation is not clinical or training advice.",
+    "subjects": [
+      "Sports Science",
+      "Performance data literacy"
+    ]
+  }
+]
