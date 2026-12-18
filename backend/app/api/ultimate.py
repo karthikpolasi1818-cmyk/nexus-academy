@@ -15,6 +15,12 @@ def limit(key,n=30):
     bucket=int(time.time())//60
     r=db('INSERT INTO nexus10_limits(key,bucket,count) VALUES(:k,:b,1) ON CONFLICT(key) DO UPDATE SET count=CASE WHEN nexus10_limits.bucket=excluded.bucket THEN nexus10_limits.count+1 ELSE 1 END,bucket=excluded.bucket RETURNING count',k=key,b=bucket)
     if r[0]['count']>n:raise HTTPException(429,'Rate limit exceeded')
+def cloud_ai_budget():
+    if not os.getenv('VERCEL'):return
+    # Shared daily budget protects free-tier credentials from account farming.
+    day=int(time.time())//86400
+    rows=db('INSERT INTO nexus10_limits(key,bucket,count) VALUES(:k,:b,1) ON CONFLICT(key) DO UPDATE SET count=CASE WHEN nexus10_limits.bucket=excluded.bucket THEN nexus10_limits.count+1 ELSE 1 END,bucket=excluded.bucket RETURNING count',k='cloud-ai-daily',b=day)
+    if rows[0]['count']>int(os.getenv('NEXUS_AI_DAILY_LIMIT','100')):raise HTTPException(429,'Daily AI limit reached; try tomorrow')
 def user(req:Request):
     token=req.cookies.get('nexus10','')
     rows=db('SELECT u.id,u.email,u.role FROM nexus10_users u JOIN nexus10_sessions s ON u.id=s.user_id WHERE s.token=:t AND s.expires>now()',t=token_hash(token))
@@ -42,7 +48,7 @@ def login(p:Credentials,req:Request,response:Response):
     if not rows or not verify(p.password,rows[0]['password']):raise HTTPException(401,'Invalid credentials')
     token=secrets.token_urlsafe(32)
     db("INSERT INTO nexus10_sessions VALUES(:t,:u,now()+interval '12 hours')",t=token_hash(token),u=rows[0]['id'])
-    response.set_cookie('nexus10',token,httponly=True,samesite='strict',secure=os.getenv('NEXUS_COOKIE_SECURE')=='1',max_age=43200,path='/')
+    response.set_cookie('nexus10',token,httponly=True,samesite='strict',secure=bool(os.getenv('VERCEL')) or os.getenv('NEXUS_COOKIE_SECURE')=='1',max_age=43200,path='/')
     return {'email':rows[0]['email'],'role':rows[0]['role']}
 @router.post('/logout')
 def logout(req:Request,response:Response):
@@ -70,7 +76,7 @@ class Code(BaseModel):
     source:str=Field(max_length=8000)
 @router.post('/run')
 def run(p:Code,u=Depends(user)):
-    if os.getenv('NEXUS_LOCAL_SANDBOX')!='1':raise HTTPException(503,'Local sandbox disabled')
+    if os.getenv('VERCEL') or os.getenv('NEXUS_LOCAL_SANDBOX')!='1':raise HTTPException(503,'Local sandbox disabled')
     limit('run:'+str(u['id']),3)
     name='nexus10-'+uuid.uuid4().hex
     args=['docker','run','--name',name,'--rm','-i','--pull=never','--network=none','--read-only','--cap-drop=ALL','--security-opt=no-new-privileges','--memory=96m','--cpus=.5','--pids-limit=16','--user=65534:65534','--log-driver=none','python:3.12-alpine','python','-I','-B','-c','import sys; exec(sys.stdin.read())']

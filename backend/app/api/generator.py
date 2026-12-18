@@ -1,8 +1,10 @@
-﻿import logging
+import logging
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel, Field
 from app.services.ai_provider import generate_ai
+
+from app.api.ultimate import user, limit
 
 router = APIRouter(
     prefix="/api/v1/generator",
@@ -33,7 +35,8 @@ class GeneratedCourse(BaseModel):
     projects: list[str]
 
 @router.post("/course")
-async def generate_course(request: CourseRequest):
+async def generate_course(request: CourseRequest, u=Depends(user)):
+    limit("ai:"+str(u["id"]),4)
 
     prompt = f"""
 Create a structured educational course.

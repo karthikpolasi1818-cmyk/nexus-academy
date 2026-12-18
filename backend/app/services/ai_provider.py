@@ -1,4 +1,4 @@
-﻿import os
+import os
 import asyncio
 import time
 
@@ -9,7 +9,7 @@ from google.genai import types
 
 load_dotenv(
     Path(__file__).resolve().parents[3] / ".env",
-    override=True
+    override=False
 )
 
 API_KEY = os.getenv("GEMINI_API_KEY")
@@ -75,6 +75,8 @@ async def generate_ai(
     json_mode: bool = False
 ):
 
+    from app.api.ultimate import cloud_ai_budget
+    await asyncio.to_thread(cloud_ai_budget)
     return await asyncio.to_thread(
         generate_sync,
         prompt,

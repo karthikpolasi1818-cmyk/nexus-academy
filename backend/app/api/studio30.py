@@ -3,7 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 from sqlalchemy import text
 from app.core.database import engine
-from app.api.ultimate import user, db, limit
+from app.api.ultimate import user, db, limit, cloud_ai_budget
 from app.services.ai_provider import generate_ai
 router=APIRouter(prefix='/api/v1/studio30',tags=['studio30'])
 class PDF(BaseModel):
@@ -20,17 +20,20 @@ def extract(raw):
     if not raw.startswith(b'%PDF-'):raise ValueError('Invalid PDF file')
     reader=PdfReader(io.BytesIO(raw))
     if reader.is_encrypted:raise ValueError('Encrypted PDFs are not supported')
+    if os.getenv("VERCEL") and len(reader.pages)>30:raise ValueError("Cloud indexing supports up to 30 pages")
     chunks=[]
     for i,p in enumerate(reader.pages,1):
         s=(p.extract_text() or '')
         for j in range(0,len(s),1800):
             if s[j:j+1800].strip():chunks.append((i,s[j:j+1800]))
+    if os.getenv("VERCEL") and len(chunks)>100:raise ValueError("Cloud indexing supports up to 100 text chunks")
     if not chunks:raise ValueError('No extractable text')
     return chunks
 def embed(s):
     from google import genai
     from google.genai import types
     client=genai.Client(api_key=os.environ['GEMINI_API_KEY'],http_options=types.HttpOptions(timeout=30000))
+    cloud_ai_budget()
     r=client.models.embed_content(model=os.getenv('NEXUS_EMBED_MODEL','gemini-embedding-001'),contents=s,config=types.EmbedContentConfig(output_dimensionality=768))
     v=r.embeddings[0].values
     if len(v)!=768:raise ValueError('Unexpected embedding dimensions')
@@ -47,6 +50,7 @@ def embed_batch(chunks):
     print(f"PDF indexing started: {total} chunks", flush=True)
     for start in range(0, total, 16):
         batch = chunks[start:start+16]
+        cloud_ai_budget()
         response = client.models.embed_content(
             model=os.getenv('NEXUS_EMBED_MODEL','gemini-embedding-001'),
             contents=[s for _,s in batch],

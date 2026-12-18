@@ -8,8 +8,8 @@ from app.core.database import engine
 from app.services.ai_provider import generate_ai
 router=APIRouter(prefix='/api/v1/studio35',tags=['studio35'])
 log=logging.getLogger('nexus35')
-MAX_BYTES=50*1024*1024
-MAX_PAGES=1000
+MAX_BYTES=(3 if os.getenv("VERCEL") else 50)*1024*1024
+MAX_PAGES=50 if os.getenv("VERCEL") else 1000
 
 def owned(id,u):
     rows=db('SELECT id,title,state,done,total,error FROM nexus35_jobs WHERE id=:i AND owner=:u',i=id,u=u['id'])
@@ -30,7 +30,7 @@ def process(id):
         for n,p in enumerate(reader.pages,1):
             if n in existing:continue
             content=p.extract_text() or ''
-            if not content.strip() and os.getenv('NEXUS_OCR')=='1':
+            if not content.strip() and os.getenv('NEXUS_OCR')=='1' and not os.getenv('VERCEL'):
                 from app.ocr50 import extract_page
                 content=extract_page(bytes(rows[0]['raw']),n)
             if len(content)>200000:raise ValueError('Page text exceeds safety limit')
@@ -50,17 +50,20 @@ async def upload(tasks:BackgroundTasks,file:UploadFile=File(...),u=Depends(user)
     limit('upload35:'+str(u['id']),3)
     raw=await file.read(MAX_BYTES+1)
     await file.close()
-    if len(raw)>MAX_BYTES:raise HTTPException(413,'Maximum 50 MiB per PDF')
+    if len(raw)>MAX_BYTES:raise HTTPException(413,f'Maximum {MAX_BYTES//1024//1024} MiB per PDF')
     if not raw.startswith(b'%PDF-'):raise HTTPException(400,'PDF required')
     id=uuid.uuid4()
     db('INSERT INTO nexus35_jobs(id,owner,title,raw) VALUES(:i,:u,:t,:r)',i=id,u=u['id'],t=(file.filename or 'document.pdf')[:200],r=raw)
-    # Queued for worker50
+    if os.getenv("VERCEL"):
+        await asyncio.to_thread(process,id)
+    # Local installation: queued for worker50
     return {'id':id}
 @router.post('/jobs/{id}/retry',status_code=202)
 def retry(id:uuid.UUID,tasks:BackgroundTasks,u=Depends(user)):
     owned(id,u)
-    rows=db("UPDATE nexus35_jobs SET state='queued',updated=now() WHERE id=:i AND owner=:u AND (state='failed' OR state='queued') RETURNING id",i=id,u=u['id'])
+    rows=db("UPDATE nexus35_jobs SET state='queued',updated=now() WHERE id=:i AND owner=:u AND (state='failed' OR state='queued' OR (state='running' AND updated < now()-interval '10 minutes')) RETURNING id",i=id,u=u['id'])
     if not rows:raise HTTPException(409,'Only failed or queued jobs can be retried')
+    if os.getenv('VERCEL'):process(id)
     return {'id':id}
 @router.get('/jobs/{id}/pdf')
 def pdf(id:uuid.UUID,u=Depends(user)):

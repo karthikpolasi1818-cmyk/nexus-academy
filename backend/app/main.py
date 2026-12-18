@@ -12,8 +12,8 @@ from app.api import generator
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    Base.metadata.create_all(bind=engine)
-    seed_departments()
+    from app.services.cloud_init import initialize
+    initialize()
     yield
     engine.dispose()
 

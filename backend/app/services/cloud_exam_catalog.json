@@ -1,0 +1,863 @@
+[
+  {
+    "code": "GATE-AE",
+    "name": "GATE AE Aerospace Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-AG",
+    "name": "GATE AG Agricultural Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-AR",
+    "name": "GATE AR Architecture and Planning",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-BM",
+    "name": "GATE BM Biomedical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-BT",
+    "name": "GATE BT Biotechnology",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-CE",
+    "name": "GATE CE Civil Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-CH",
+    "name": "GATE CH Chemical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-CS",
+    "name": "GATE CS Computer Science and Information Technology",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-CY",
+    "name": "GATE CY Chemistry",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-DA",
+    "name": "GATE DA Data Science and Artificial Intelligence",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-EC",
+    "name": "GATE EC Electronics and Communication Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-EE",
+    "name": "GATE EE Electrical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-ES",
+    "name": "GATE ES Environmental Science and Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-EY",
+    "name": "GATE EY Ecology and Evolution",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-GE",
+    "name": "GATE GE Geomatics Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-GG",
+    "name": "GATE GG Geology and Geophysics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-IN",
+    "name": "GATE IN Instrumentation Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-MA",
+    "name": "GATE MA Mathematics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-ME",
+    "name": "GATE ME Mechanical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-MN",
+    "name": "GATE MN Mining Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-MT",
+    "name": "GATE MT Metallurgical Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-NM",
+    "name": "GATE NM Naval Architecture and Marine Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-PE",
+    "name": "GATE PE Petroleum Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-PH",
+    "name": "GATE PH Physics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-PI",
+    "name": "GATE PI Production and Industrial Engineering",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-ST",
+    "name": "GATE ST Statistics",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-TF",
+    "name": "GATE TF Textile Engineering and Fibre Science",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-XE",
+    "name": "GATE XE Engineering Sciences",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-XH",
+    "name": "GATE XH Humanities and Social Sciences",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "GATE-XL",
+    "name": "GATE XL Life Sciences",
+    "category": "GATE",
+    "source": "https://gate2026.iitg.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "CAT",
+    "name": "CAT",
+    "category": "Management",
+    "source": "https://iimcat.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "XAT",
+    "name": "XAT",
+    "category": "Management",
+    "source": "https://xatonline.in/",
+    "country": "India"
+  },
+  {
+    "code": "CMAT",
+    "name": "CMAT",
+    "category": "Management",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "UPSC-CSE",
+    "name": "UPSC CSE",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "UPSC-IFOS",
+    "name": "UPSC IFOS",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "UPSC-ESE",
+    "name": "UPSC ESE",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "NDA",
+    "name": "NDA",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "CDS",
+    "name": "CDS",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "CAPF",
+    "name": "CAPF",
+    "category": "Civil services and defence",
+    "source": "https://upsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-CGL",
+    "name": "SSC CGL",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-CHSL",
+    "name": "SSC CHSL",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-MTS",
+    "name": "SSC MTS",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-CPO",
+    "name": "SSC CPO",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-JE",
+    "name": "SSC JE",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-GD",
+    "name": "SSC GD",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "SSC-STENO",
+    "name": "SSC STENO",
+    "category": "SSC",
+    "source": "https://ssc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "IBPS-PO",
+    "name": "IBPS PO",
+    "category": "Banking",
+    "source": "https://www.ibps.in/",
+    "country": "India"
+  },
+  {
+    "code": "IBPS-CSA",
+    "name": "IBPS CSA",
+    "category": "Banking",
+    "source": "https://www.ibps.in/",
+    "country": "India"
+  },
+  {
+    "code": "IBPS-SO",
+    "name": "IBPS SO",
+    "category": "Banking",
+    "source": "https://www.ibps.in/",
+    "country": "India"
+  },
+  {
+    "code": "IBPS-RRB",
+    "name": "IBPS RRB",
+    "category": "Banking",
+    "source": "https://www.ibps.in/",
+    "country": "India"
+  },
+  {
+    "code": "SBI-PO",
+    "name": "SBI PO",
+    "category": "Banking",
+    "source": "https://sbi.co.in/",
+    "country": "India"
+  },
+  {
+    "code": "SBI-CLERK",
+    "name": "SBI CLERK",
+    "category": "Banking",
+    "source": "https://sbi.co.in/",
+    "country": "India"
+  },
+  {
+    "code": "RBI-GRADE-B",
+    "name": "RBI GRADE B",
+    "category": "Regulatory",
+    "source": "https://www.rbi.org.in/",
+    "country": "India"
+  },
+  {
+    "code": "RBI-ASSISTANT",
+    "name": "RBI ASSISTANT",
+    "category": "Regulatory",
+    "source": "https://www.rbi.org.in/",
+    "country": "India"
+  },
+  {
+    "code": "SEBI-GRADE-A",
+    "name": "SEBI GRADE A",
+    "category": "Regulatory",
+    "source": "https://www.sebi.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "NABARD-GRADE-A",
+    "name": "NABARD GRADE A",
+    "category": "Regulatory",
+    "source": "https://www.nabard.org/",
+    "country": "India"
+  },
+  {
+    "code": "RRB-NTPC",
+    "name": "RRB NTPC",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "RRB-ALP",
+    "name": "RRB ALP",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "RRB-JE",
+    "name": "RRB JE",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "RRB-GROUP-D",
+    "name": "RRB GROUP D",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "RRB-TECHNICIAN",
+    "name": "RRB TECHNICIAN",
+    "category": "Railways",
+    "source": "https://www.rrbcdg.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "AFCAT",
+    "name": "AFCAT",
+    "category": "Defence",
+    "source": "https://afcat.cdac.in/",
+    "country": "India"
+  },
+  {
+    "code": "ARMY-AGNIVEER",
+    "name": "ARMY AGNIVEER",
+    "category": "Defence",
+    "source": "https://joinindianarmy.nic.in/",
+    "country": "India"
+  },
+  {
+    "code": "ISRO",
+    "name": "ISRO",
+    "category": "Engineering recruitment",
+    "source": "https://www.isro.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "DRDO",
+    "name": "DRDO",
+    "category": "Engineering recruitment",
+    "source": "https://www.drdo.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "BARC",
+    "name": "BARC",
+    "category": "Engineering recruitment",
+    "source": "https://www.barc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "TGPSC-GROUP-1",
+    "name": "TGPSC GROUP 1",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "TGPSC-GROUP-2",
+    "name": "TGPSC GROUP 2",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "TGPSC-GROUP-3",
+    "name": "TGPSC GROUP 3",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "TGPSC-GROUP-4",
+    "name": "TGPSC GROUP 4",
+    "category": "State government",
+    "source": "https://www.tspsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "APPSC-GROUP-1",
+    "name": "APPSC GROUP 1",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "APPSC-GROUP-2",
+    "name": "APPSC GROUP 2",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "APPSC-GROUP-3",
+    "name": "APPSC GROUP 3",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "APPSC-GROUP-4",
+    "name": "APPSC GROUP 4",
+    "category": "State government",
+    "source": "https://psc.ap.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "MPSC",
+    "name": "MPSC",
+    "category": "State government",
+    "source": "https://mpsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "UPPSC",
+    "name": "UPPSC",
+    "category": "State government",
+    "source": "https://uppsc.up.nic.in/",
+    "country": "India"
+  },
+  {
+    "code": "TNPSC",
+    "name": "TNPSC",
+    "category": "State government",
+    "source": "https://www.tnpsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "KERALA-PSC",
+    "name": "KERALA PSC",
+    "category": "State government",
+    "source": "https://www.keralapsc.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "BPSC",
+    "name": "BPSC",
+    "category": "State government",
+    "source": "https://bpsc.bihar.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "RPSC",
+    "name": "RPSC",
+    "category": "State government",
+    "source": "https://rpsc.rajasthan.gov.in/",
+    "country": "India"
+  },
+  {
+    "code": "CTET",
+    "name": "CTET",
+    "category": "Teaching",
+    "source": "https://ctet.nic.in/",
+    "country": "India"
+  },
+  {
+    "code": "UGC-NET",
+    "name": "UGC NET",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "CSIR-NET",
+    "name": "CSIR NET",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "NEET-UG",
+    "name": "NEET UG",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "JEE-MAIN",
+    "name": "JEE MAIN",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "CUET-UG",
+    "name": "CUET UG",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "CUET-PG",
+    "name": "CUET PG",
+    "category": "Teaching and admissions",
+    "source": "https://www.nta.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "NEET-PG",
+    "name": "NEET PG",
+    "category": "Medical",
+    "source": "https://natboard.edu.in/",
+    "country": "India"
+  },
+  {
+    "code": "INI-CET",
+    "name": "INI CET",
+    "category": "Medical",
+    "source": "https://www.aiimsexams.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "JEE-ADVANCED",
+    "name": "JEE ADVANCED",
+    "category": "Engineering admissions",
+    "source": "https://jeeadv.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "CLAT",
+    "name": "CLAT",
+    "category": "Law",
+    "source": "https://consortiumofnlus.ac.in/",
+    "country": "India"
+  },
+  {
+    "code": "AILET",
+    "name": "AILET",
+    "category": "Law",
+    "source": "https://nationallawuniversitydelhi.in/",
+    "country": "India"
+  },
+  {
+    "code": "GRE",
+    "name": "GRE",
+    "category": "International",
+    "source": "https://www.ets.org/",
+    "country": "International"
+  },
+  {
+    "code": "TOEFL",
+    "name": "TOEFL",
+    "category": "International",
+    "source": "https://www.ets.org/",
+    "country": "International"
+  },
+  {
+    "code": "GMAT",
+    "name": "GMAT",
+    "category": "International",
+    "source": "https://www.mba.com/",
+    "country": "International"
+  },
+  {
+    "code": "IELTS",
+    "name": "IELTS",
+    "category": "International",
+    "source": "https://ielts.org/",
+    "country": "International"
+  },
+  {
+    "code": "SAT",
+    "name": "SAT",
+    "category": "International",
+    "source": "https://satsuite.collegeboard.org/",
+    "country": "International"
+  },
+  {
+    "code": "ACT",
+    "name": "ACT",
+    "country": "United States",
+    "category": "Admissions",
+    "source": "https://www.act.org/"
+  },
+  {
+    "code": "AP",
+    "name": "Advanced Placement",
+    "country": "United States",
+    "category": "School",
+    "source": "https://apstudents.collegeboard.org/"
+  },
+  {
+    "code": "USMLE",
+    "name": "USMLE",
+    "country": "United States",
+    "category": "Medical",
+    "source": "https://www.usmle.org/"
+  },
+  {
+    "code": "MCAT",
+    "name": "MCAT",
+    "country": "United States",
+    "category": "Medical",
+    "source": "https://students-residents.aamc.org/"
+  },
+  {
+    "code": "GCSE",
+    "name": "GCSE",
+    "country": "United Kingdom",
+    "category": "School",
+    "source": "https://www.aqa.org.uk/"
+  },
+  {
+    "code": "PLAB",
+    "name": "PLAB",
+    "country": "United Kingdom",
+    "category": "Medical",
+    "source": "https://www.gmc-uk.org/"
+  },
+  {
+    "code": "IB",
+    "name": "International Baccalaureate",
+    "country": "International",
+    "category": "School",
+    "source": "https://www.ibo.org/"
+  },
+  {
+    "code": "JLPT",
+    "name": "Japanese Language Proficiency Test",
+    "country": "Japan",
+    "category": "Language",
+    "source": "https://www.jlpt.jp/"
+  },
+  {
+    "code": "EJU",
+    "name": "EJU",
+    "country": "Japan",
+    "category": "Admissions",
+    "source": "https://www.jasso.go.jp/"
+  },
+  {
+    "code": "TOPIK",
+    "name": "TOPIK",
+    "country": "South Korea",
+    "category": "Language",
+    "source": "https://www.topik.go.kr/"
+  },
+  {
+    "code": "HSK",
+    "name": "HSK",
+    "country": "China",
+    "category": "Language",
+    "source": "https://www.chinesetest.cn/"
+  },
+  {
+    "code": "DELE",
+    "name": "DELE",
+    "country": "Spain",
+    "category": "Language",
+    "source": "https://examenes.cervantes.es/"
+  },
+  {
+    "code": "GOETHE",
+    "name": "Goethe German exams",
+    "country": "Germany",
+    "category": "Language",
+    "source": "https://www.goethe.de/"
+  },
+  {
+    "code": "DELF",
+    "name": "DELF DALF",
+    "country": "France",
+    "category": "Language",
+    "source": "https://www.france-education-international.fr/"
+  },
+  {
+    "code": "ENEM",
+    "name": "ENEM",
+    "country": "Brazil",
+    "category": "Admissions",
+    "source": "https://www.gov.br/inep/"
+  },
+  {
+    "code": "YKS",
+    "name": "YKS",
+    "country": "Turkey",
+    "category": "Admissions",
+    "source": "https://www.osym.gov.tr/"
+  },
+  {
+    "code": "AMC",
+    "name": "AMC examinations",
+    "country": "Australia",
+    "category": "Medical",
+    "source": "https://www.amc.org.au/"
+  },
+  {
+    "code": "CFA",
+    "name": "CFA",
+    "country": "International",
+    "category": "Finance",
+    "source": "https://www.cfainstitute.org/"
+  },
+  {
+    "code": "ACCA",
+    "name": "ACCA",
+    "country": "International",
+    "category": "Accounting",
+    "source": "https://www.accaglobal.com/"
+  },
+  {
+    "code": "PMP",
+    "name": "PMP",
+    "country": "International",
+    "category": "Professional",
+    "source": "https://www.pmi.org/"
+  },
+  {
+    "code": "AWS",
+    "name": "AWS Certification",
+    "country": "International",
+    "category": "Technology",
+    "source": "https://aws.amazon.com/certification/"
+  },
+  {
+    "code": "AZURE",
+    "name": "Microsoft Certifications",
+    "country": "International",
+    "category": "Technology",
+    "source": "https://learn.microsoft.com/credentials/"
+  },
+  {
+    "code": "CCNA",
+    "name": "CCNA",
+    "country": "International",
+    "category": "Technology",
+    "source": "https://www.cisco.com/"
+  },
+  {
+    "code": "RHCSA",
+    "name": "RHCSA",
+    "country": "International",
+    "category": "Technology",
+    "source": "https://www.redhat.com/"
+  },
+  {
+    "code": "CKA",
+    "name": "CKA",
+    "country": "International",
+    "category": "Technology",
+    "source": "https://www.cncf.io/"
+  },
+  {
+    "code": "IMO",
+    "name": "International Mathematical Olympiad",
+    "country": "International",
+    "category": "Olympiad",
+    "source": "https://www.imo-official.org/"
+  }
+]

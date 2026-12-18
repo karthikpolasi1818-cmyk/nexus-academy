@@ -4,7 +4,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import text
-from app.api.ultimate import db, user, limit
+from app.api.ultimate import db, user, limit, cloud_ai_budget
 
 from app.core.database import engine
 router=APIRouter(prefix='/api/v1/studio40')
@@ -13,6 +13,7 @@ class Ask(BaseModel):
 @router.post('/stream')
 async def stream(p:Ask,u=Depends(user)):
     limit('stream40:'+str(u['id']),3)
+    await asyncio.to_thread(cloud_ai_budget)
     from google import genai
     from google.genai import types
     client=genai.Client(api_key=os.environ['GEMINI_API_KEY'],http_options=types.HttpOptions(timeout=120000))

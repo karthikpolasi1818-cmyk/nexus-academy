@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useState } from "react";
 import ReactMarkdown from "react-markdown";
@@ -226,7 +226,7 @@ export default function NotesPage() {
 
           <h1 className="text-4xl font-bold md:text-5xl">
             Learn. Understand. Master.
-          </h1>
+          </h1><p className="text-sm text-cyan-400"><a href="/ultimate" className="underline">Sign in / create your student account</a> to save your own learning records.</p>
 
           <p className="mt-4 max-w-3xl text-slate-400">
             Generate chapter-wise educational notes for any subject,

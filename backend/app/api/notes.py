@@ -1,4 +1,4 @@
-﻿import logging
+import logging
 
 from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel, Field
@@ -7,7 +7,8 @@ from sqlalchemy import or_
 from sqlalchemy.dialects.postgresql import insert
 
 from app.core.database import get_db
-from app.models.notes import CourseNote
+from app.models.notes import PersonalCourseNote as CourseNote
+from app.api.ultimate import user, limit
 from app.services.ai_provider import generate_ai
 
 router = APIRouter(
@@ -27,10 +28,11 @@ class NotesRequest(BaseModel):
 @router.get("/")
 def list_notes(
     search: str = "",
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    u=Depends(user)
 ):
 
-    query = db.query(CourseNote)
+    query = db.query(CourseNote).filter_by(owner=str(u["id"]))
 
     if search:
         query = query.filter(
@@ -59,11 +61,12 @@ def list_notes(
 @router.get("/{note_id}")
 def get_note(
     note_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    u=Depends(user)
 ):
 
     note = db.query(CourseNote).filter_by(
-        id=note_id
+        id=note_id, owner=str(u["id"])
     ).first()
 
     if not note:
@@ -82,7 +85,8 @@ def get_note(
 @router.post("/generate")
 async def generate_notes(
     request: NotesRequest,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    u=Depends(user)
 ):
 
     subject = request.subject.strip().lower()
@@ -91,6 +95,7 @@ async def generate_notes(
     language = request.language.strip().lower()
 
     filters = {
+        "owner": str(u["id"]),
         "subject": subject,
         "chapter": chapter,
         "level": level,
@@ -111,6 +116,7 @@ async def generate_notes(
         }
 
     db.rollback()
+    limit("ai:"+str(u["id"]),4)
 
     prompt = f"""
 Write comprehensive educational chapter notes.
@@ -168,6 +174,7 @@ Avoid fabricated references.
             model=result["model"]
         ).on_conflict_do_nothing(
             index_elements=[
+                "owner",
                 "subject",
                 "level",
                 "chapter",

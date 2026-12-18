@@ -1,9 +1,11 @@
-﻿import os
+import os
 import logging
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel, Field
 from app.services.ai_provider import generate_ai
+
+from app.api.ultimate import user, limit
 
 router = APIRouter(
     prefix="/api/v1/ai",
@@ -32,7 +34,8 @@ def status():
 
 
 @router.post("/tutor")
-async def tutor(request: TutorRequest):
+async def tutor(request: TutorRequest, u=Depends(user)):
+    limit("ai:"+str(u["id"]),4)
 
     try:
 
