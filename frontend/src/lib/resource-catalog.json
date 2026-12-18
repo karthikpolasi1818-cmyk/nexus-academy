@@ -1,0 +1,1748 @@
+{
+  "resources": [
+    {
+      "id": "leetcode",
+      "name": "LeetCode",
+      "url": "https://leetcode.com/problemset/",
+      "kind": "Practice",
+      "keywords": "dsa algorithms data structures interview programming sql",
+      "description": "Algorithm problems and interview preparation."
+    },
+    {
+      "id": "hackerrank",
+      "name": "HackerRank",
+      "url": "https://www.hackerrank.com/dashboard",
+      "kind": "Practice",
+      "keywords": "programming sql python java problem solving interview",
+      "description": "Coding and technical skill assessments."
+    },
+    {
+      "id": "hackerearth",
+      "name": "HackerEarth",
+      "url": "https://www.hackerearth.com/practice/",
+      "kind": "Practice",
+      "keywords": "algorithms data structures programming hackathon",
+      "description": "Programming exercises and contests."
+    },
+    {
+      "id": "codechef",
+      "name": "CodeChef",
+      "url": "https://www.codechef.com/practice",
+      "kind": "Practice",
+      "keywords": "competitive programming algorithms",
+      "description": "Programming problems and learning paths."
+    },
+    {
+      "id": "codeforces",
+      "name": "Codeforces",
+      "url": "https://codeforces.com/problemset",
+      "kind": "Practice",
+      "keywords": "competitive programming algorithms",
+      "description": "Competitive programming problem archive."
+    },
+    {
+      "id": "atcoder",
+      "name": "AtCoder",
+      "url": "https://atcoder.jp/",
+      "kind": "Practice",
+      "keywords": "competitive programming algorithms",
+      "description": "Programming contests and past problems."
+    },
+    {
+      "id": "exercism",
+      "name": "Exercism",
+      "url": "https://exercism.org/",
+      "kind": "Practice",
+      "keywords": "language programming python rust go java c c++",
+      "description": "Language-specific exercises."
+    },
+    {
+      "id": "codewars",
+      "name": "Codewars",
+      "url": "https://www.codewars.com/",
+      "kind": "Practice",
+      "keywords": "programming kata",
+      "description": "Community coding exercises."
+    },
+    {
+      "id": "projecteuler",
+      "name": "Project Euler",
+      "url": "https://projecteuler.net/",
+      "kind": "Practice",
+      "keywords": "mathematics algorithms",
+      "description": "Mathematical programming problems."
+    },
+    {
+      "id": "freecodecamp",
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/",
+      "kind": "Courses",
+      "keywords": "web frontend backend javascript python coding",
+      "description": "Guided coding curricula and projects."
+    },
+    {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "kind": "Reference",
+      "keywords": "html css javascript web frontend browser",
+      "description": "Web development documentation."
+    },
+    {
+      "id": "frontendmentor",
+      "name": "Frontend Mentor",
+      "url": "https://www.frontendmentor.io/",
+      "kind": "Practice",
+      "keywords": "frontend react css design",
+      "description": "Frontend project challenges."
+    },
+    {
+      "id": "theodin",
+      "name": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "kind": "Courses",
+      "keywords": "full stack web javascript ruby",
+      "description": "Project-based web development curriculum."
+    },
+    {
+      "id": "githubskills",
+      "name": "GitHub Skills",
+      "url": "https://skills.github.com/",
+      "kind": "Practice",
+      "keywords": "git github ci cd version control",
+      "description": "Guided GitHub workflows."
+    },
+    {
+      "id": "kaggle",
+      "name": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn",
+      "kind": "Practice",
+      "keywords": "python machine learning pandas data science analytics",
+      "description": "Short data-science lessons and notebooks."
+    },
+    {
+      "id": "kagglecomp",
+      "name": "Kaggle Competitions",
+      "url": "https://www.kaggle.com/competitions",
+      "kind": "Practice",
+      "keywords": "machine learning competitions datasets",
+      "description": "Applied data-science competitions."
+    },
+    {
+      "id": "googleml",
+      "name": "Google ML Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "kind": "Courses",
+      "keywords": "machine learning classification regression neural networks",
+      "description": "Practical ML fundamentals."
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Learn",
+      "url": "https://huggingface.co/learn",
+      "kind": "Courses",
+      "keywords": "llm nlp transformers agents deep learning",
+      "description": "AI learning tracks and models."
+    },
+    {
+      "id": "fastai",
+      "name": "fast.ai",
+      "url": "https://course.fast.ai/",
+      "kind": "Courses",
+      "keywords": "deep learning machine learning",
+      "description": "Practical deep learning course."
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Tutorials",
+      "url": "https://pytorch.org/tutorials/",
+      "kind": "Reference",
+      "keywords": "deep learning neural networks pytorch",
+      "description": "Framework tutorials and examples."
+    },
+    {
+      "id": "colab",
+      "name": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "kind": "Labs",
+      "keywords": "python notebook ai data science",
+      "description": "Hosted notebooks; limits and access conditions apply."
+    },
+    {
+      "id": "sqlbolt",
+      "name": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "kind": "Practice",
+      "keywords": "sql joins database queries",
+      "description": "Interactive SQL lessons."
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL Documentation",
+      "url": "https://www.postgresql.org/docs/",
+      "kind": "Reference",
+      "keywords": "postgresql sql database",
+      "description": "Official PostgreSQL manuals."
+    },
+    {
+      "id": "dbt",
+      "name": "dbt Learn",
+      "url": "https://learn.getdbt.com/",
+      "kind": "Courses",
+      "keywords": "data engineering dbt analytics etl",
+      "description": "Analytics engineering learning."
+    },
+    {
+      "id": "datazoom",
+      "name": "DataTalksClub Zoomcamp",
+      "url": "https://datatalks.club/",
+      "kind": "Courses",
+      "keywords": "data engineering mlops pipelines",
+      "description": "Community-led technical learning."
+    },
+    {
+      "id": "apache",
+      "name": "Apache Spark",
+      "url": "https://spark.apache.org/docs/latest/",
+      "kind": "Reference",
+      "keywords": "spark distributed data engineering",
+      "description": "Spark documentation and examples."
+    },
+    {
+      "id": "aws",
+      "name": "AWS Skill Builder",
+      "url": "https://skillbuilder.aws/",
+      "kind": "Courses",
+      "keywords": "aws cloud infrastructure devops",
+      "description": "AWS cloud learning."
+    },
+    {
+      "id": "mslearn",
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/training/",
+      "kind": "Courses",
+      "keywords": "azure cloud csharp data security",
+      "description": "Microsoft technical learning."
+    },
+    {
+      "id": "googlecloud",
+      "name": "Google Cloud Skills",
+      "url": "https://www.cloudskillsboost.google/",
+      "kind": "Labs",
+      "keywords": "gcp cloud kubernetes data ai",
+      "description": "Cloud learning paths and labs."
+    },
+    {
+      "id": "docker",
+      "name": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/",
+      "kind": "Reference",
+      "keywords": "docker container devops",
+      "description": "Official container tutorials."
+    },
+    {
+      "id": "kube",
+      "name": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/tutorials/",
+      "kind": "Reference",
+      "keywords": "kubernetes orchestration cloud",
+      "description": "Official Kubernetes tutorials."
+    },
+    {
+      "id": "linux",
+      "name": "Linux Foundation Training",
+      "url": "https://training.linuxfoundation.org/",
+      "kind": "Courses",
+      "keywords": "linux systems cloud",
+      "description": "Systems and infrastructure courses."
+    },
+    {
+      "id": "cisco",
+      "name": "Cisco Networking Academy",
+      "url": "https://www.netacad.com/",
+      "kind": "Courses",
+      "keywords": "networking cybersecurity linux",
+      "description": "Networking and IT learning."
+    },
+    {
+      "id": "portswigger",
+      "name": "PortSwigger Web Security Academy",
+      "url": "https://portswigger.net/web-security",
+      "kind": "Labs",
+      "keywords": "web security cybersecurity ethical hacking",
+      "description": "Authorized web security labs."
+    },
+    {
+      "id": "tryhackme",
+      "name": "TryHackMe",
+      "url": "https://tryhackme.com/",
+      "kind": "Labs",
+      "keywords": "cybersecurity ctf ethical hacking",
+      "description": "Guided security practice labs."
+    },
+    {
+      "id": "hackthebox",
+      "name": "Hack The Box Academy",
+      "url": "https://academy.hackthebox.com/",
+      "kind": "Labs",
+      "keywords": "cybersecurity pentest ctf",
+      "description": "Authorized cybersecurity training."
+    },
+    {
+      "id": "picoctf",
+      "name": "picoCTF",
+      "url": "https://picoctf.org/",
+      "kind": "Practice",
+      "keywords": "cybersecurity ctf",
+      "description": "Educational security challenges."
+    },
+    {
+      "id": "wokwi",
+      "name": "Wokwi",
+      "url": "https://wokwi.com/",
+      "kind": "Labs",
+      "keywords": "embedded arduino esp32 electronics microcontroller iot",
+      "description": "Virtual microcontroller projects."
+    },
+    {
+      "id": "tinkercad",
+      "name": "Tinkercad",
+      "url": "https://www.tinkercad.com/",
+      "kind": "Labs",
+      "keywords": "circuits electronics cad 3d",
+      "description": "Circuit simulation and 3D design."
+    },
+    {
+      "id": "falstad",
+      "name": "CircuitJS",
+      "url": "https://www.falstad.com/circuit/",
+      "kind": "Labs",
+      "keywords": "electrical circuit analog electronics",
+      "description": "Interactive circuit simulations."
+    },
+    {
+      "id": "hdlbits",
+      "name": "HDLBits",
+      "url": "https://hdlbits.01xz.net/wiki/Main_Page",
+      "kind": "Practice",
+      "keywords": "verilog vlsi digital logic",
+      "description": "Digital logic and Verilog exercises."
+    },
+    {
+      "id": "vlab",
+      "name": "Virtual Labs India",
+      "url": "https://www.vlab.co.in/",
+      "kind": "Labs",
+      "keywords": "engineering electronics mechanical chemistry electrical civil",
+      "description": "Remote and simulated laboratory activities."
+    },
+    {
+      "id": "phet",
+      "name": "PhET",
+      "url": "https://phet.colorado.edu/",
+      "kind": "Labs",
+      "keywords": "physics chemistry math science circuit",
+      "description": "Interactive science and mathematics simulations."
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "url": "https://www.freecad.org/",
+      "kind": "Tools",
+      "keywords": "mechanical cad design 3d",
+      "description": "Open-source CAD software."
+    },
+    {
+      "id": "autodesk",
+      "name": "Autodesk Learning",
+      "url": "https://www.autodesk.com/learn",
+      "kind": "Courses",
+      "keywords": "architecture civil cad mechanical",
+      "description": "Design software learning resources."
+    },
+    {
+      "id": "ros",
+      "name": "ROS Documentation",
+      "url": "https://docs.ros.org/",
+      "kind": "Reference",
+      "keywords": "robotics automation ros",
+      "description": "Robot software tutorials."
+    },
+    {
+      "id": "gazebo",
+      "name": "Gazebo",
+      "url": "https://gazebosim.org/",
+      "kind": "Labs",
+      "keywords": "robotics simulation automation",
+      "description": "Robotics simulation software."
+    },
+    {
+      "id": "khan",
+      "name": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "kind": "Courses",
+      "keywords": "math science economics school sat",
+      "description": "Lessons and practice problems."
+    },
+    {
+      "id": "geogebra",
+      "name": "GeoGebra",
+      "url": "https://www.geogebra.org/",
+      "kind": "Labs",
+      "keywords": "geometry algebra calculus mathematics",
+      "description": "Interactive mathematics activities."
+    },
+    {
+      "id": "desmos",
+      "name": "Desmos",
+      "url": "https://www.desmos.com/",
+      "kind": "Tools",
+      "keywords": "graphing algebra calculus",
+      "description": "Mathematical visualization tools."
+    },
+    {
+      "id": "openstax",
+      "name": "OpenStax",
+      "url": "https://openstax.org/",
+      "kind": "Reference",
+      "keywords": "textbook science mathematics business humanities school",
+      "description": "Open educational textbooks."
+    },
+    {
+      "id": "mit",
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "kind": "Courses",
+      "keywords": "university engineering mathematics science economics",
+      "description": "University teaching materials."
+    },
+    {
+      "id": "nptel",
+      "name": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "kind": "Courses",
+      "keywords": "engineering technology india university",
+      "description": "IIT and IISc course resources."
+    },
+    {
+      "id": "swayam",
+      "name": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "kind": "Courses",
+      "keywords": "india university school research",
+      "description": "Indian online courses."
+    },
+    {
+      "id": "openlearn",
+      "name": "OpenLearn",
+      "url": "https://www.open.edu/openlearn/",
+      "kind": "Courses",
+      "keywords": "education humanities business science",
+      "description": "Open University learning resources."
+    },
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "url": "https://www.coursera.org/",
+      "kind": "Courses",
+      "keywords": "professional university career courses",
+      "description": "University and professional learning; some offerings paid."
+    },
+    {
+      "id": "edx",
+      "name": "edX",
+      "url": "https://www.edx.org/",
+      "kind": "Courses",
+      "keywords": "university professional courses",
+      "description": "University and professional courses; some offerings paid."
+    },
+    {
+      "id": "who",
+      "name": "OpenWHO",
+      "url": "https://openwho.org/",
+      "kind": "Reference",
+      "keywords": "healthcare public health emergency medicine",
+      "description": "Public health learning materials, not clinical certification."
+    },
+    {
+      "id": "pubmed",
+      "name": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "kind": "Reference",
+      "keywords": "medical research biology healthcare",
+      "description": "Biomedical literature database."
+    },
+    {
+      "id": "medline",
+      "name": "MedlinePlus",
+      "url": "https://medlineplus.gov/",
+      "kind": "Reference",
+      "keywords": "health medicine anatomy patient education",
+      "description": "Health information and educational resources."
+    },
+    {
+      "id": "sba",
+      "name": "SBA Learning Center",
+      "url": "https://www.sba.gov/",
+      "kind": "Reference",
+      "keywords": "business entrepreneurship management",
+      "description": "Small-business learning and planning resources."
+    },
+    {
+      "id": "cfainstitute",
+      "name": "CFA Institute",
+      "url": "https://www.cfainstitute.org/",
+      "kind": "Reference",
+      "keywords": "finance investment accounting economics",
+      "description": "Professional finance education information."
+    },
+    {
+      "id": "investopedia",
+      "name": "Investopedia",
+      "url": "https://www.investopedia.com/",
+      "kind": "Reference",
+      "keywords": "finance economics investment accounting",
+      "description": "Financial terminology and concepts."
+    },
+    {
+      "id": "fred",
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "kind": "Tools",
+      "keywords": "economics statistics economic data",
+      "description": "Economic data and charts."
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/",
+      "kind": "Courses",
+      "keywords": "marketing sales crm content",
+      "description": "Marketing and sales learning."
+    },
+    {
+      "id": "skillshop",
+      "name": "Google Skillshop",
+      "url": "https://skillshop.withgoogle.com/",
+      "kind": "Courses",
+      "keywords": "digital marketing ads analytics",
+      "description": "Google product learning."
+    },
+    {
+      "id": "figma",
+      "name": "Figma Learn",
+      "url": "https://help.figma.com/",
+      "kind": "Reference",
+      "keywords": "ui ux design prototyping",
+      "description": "Design and prototyping guidance."
+    },
+    {
+      "id": "blender",
+      "name": "Blender Tutorials",
+      "url": "https://www.blender.org/support/tutorials/",
+      "kind": "Courses",
+      "keywords": "animation 3d creative design",
+      "description": "3D creation tutorials."
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe Learn",
+      "url": "https://www.adobe.com/learn",
+      "kind": "Courses",
+      "keywords": "photo illustration video graphic design",
+      "description": "Creative software learning."
+    },
+    {
+      "id": "unity",
+      "name": "Unity Learn",
+      "url": "https://learn.unity.com/",
+      "kind": "Courses",
+      "keywords": "game development unity csharp",
+      "description": "Game-development tutorials."
+    },
+    {
+      "id": "godot",
+      "name": "Godot Documentation",
+      "url": "https://docs.godotengine.org/",
+      "kind": "Reference",
+      "keywords": "game development godot",
+      "description": "Game engine guides."
+    },
+    {
+      "id": "unreal",
+      "name": "Unreal Engine Learn",
+      "url": "https://dev.epicgames.com/community/unreal-engine/learning",
+      "kind": "Courses",
+      "keywords": "unreal game development 3d",
+      "description": "Interactive development learning resources."
+    },
+    {
+      "id": "indiacode",
+      "name": "India Code",
+      "url": "https://www.indiacode.nic.in/",
+      "kind": "Reference",
+      "keywords": "law governance indian acts",
+      "description": "Official Indian legislation database."
+    },
+    {
+      "id": "lawcornell",
+      "name": "Cornell Legal Information Institute",
+      "url": "https://www.law.cornell.edu/",
+      "kind": "Reference",
+      "keywords": "law us governance",
+      "description": "US legal information and reference."
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "url": "https://www.duolingo.com/",
+      "kind": "Practice",
+      "keywords": "languages english french german spanish",
+      "description": "Language practice."
+    },
+    {
+      "id": "bbcenglish",
+      "name": "BBC Learning English",
+      "url": "https://www.bbc.co.uk/learningenglish/",
+      "kind": "Courses",
+      "keywords": "english language grammar speaking",
+      "description": "English language lessons."
+    },
+    {
+      "id": "purdue",
+      "name": "Purdue OWL",
+      "url": "https://owl.purdue.edu/",
+      "kind": "Reference",
+      "keywords": "english writing academic research",
+      "description": "Writing and citation guides."
+    },
+    {
+      "id": "gutenberg",
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "kind": "Reference",
+      "keywords": "literature humanities reading",
+      "description": "Public-domain literature and books."
+    },
+    {
+      "id": "smithsonian",
+      "name": "Smithsonian Learning Lab",
+      "url": "https://learninglab.si.edu/",
+      "kind": "Reference",
+      "keywords": "history humanities social sciences arts",
+      "description": "Museum-based learning collections."
+    },
+    {
+      "id": "diksha",
+      "name": "DIKSHA",
+      "url": "https://diksha.gov.in/",
+      "kind": "Courses",
+      "keywords": "school education india teachers",
+      "description": "School learning in India."
+    },
+    {
+      "id": "ncert",
+      "name": "NCERT",
+      "url": "https://ncert.nic.in/",
+      "kind": "Reference",
+      "keywords": "school textbooks india",
+      "description": "Official school education materials."
+    },
+    {
+      "id": "nta",
+      "name": "National Testing Agency",
+      "url": "https://www.nta.ac.in/",
+      "kind": "Reference",
+      "keywords": "jee neet ugc net exams",
+      "description": "Official exam information; verify current notices."
+    },
+    {
+      "id": "upsc",
+      "name": "UPSC",
+      "url": "https://upsc.gov.in/",
+      "kind": "Reference",
+      "keywords": "civil services upsc competitive examinations",
+      "description": "Official examination resources."
+    },
+    {
+      "id": "ssc",
+      "name": "Staff Selection Commission",
+      "url": "https://ssc.gov.in/",
+      "kind": "Reference",
+      "keywords": "ssc competitive exams government",
+      "description": "Official exam information."
+    },
+    {
+      "id": "ets",
+      "name": "ETS",
+      "url": "https://www.ets.org/",
+      "kind": "Reference",
+      "keywords": "gre toefl exams",
+      "description": "Official test information and preparation."
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "kind": "Reference",
+      "keywords": "research ai mathematics science physics",
+      "description": "Research preprints; not necessarily peer-reviewed."
+    },
+    {
+      "id": "scholar",
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/",
+      "kind": "Reference",
+      "keywords": "research literature citation",
+      "description": "Academic literature discovery."
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "url": "https://www.zotero.org/",
+      "kind": "Tools",
+      "keywords": "research citation bibliography",
+      "description": "Reference management."
+    },
+    {
+      "id": "fao",
+      "name": "FAO eLearning Academy",
+      "url": "https://elearning.fao.org/",
+      "kind": "Courses",
+      "keywords": "agriculture environment food sustainability",
+      "description": "Agriculture and food-system learning."
+    },
+    {
+      "id": "nasa",
+      "name": "NASA Science",
+      "url": "https://science.nasa.gov/",
+      "kind": "Reference",
+      "keywords": "space climate astronomy environment",
+      "description": "Science and space learning resources."
+    },
+    {
+      "id": "musictheory",
+      "name": "musictheory.net",
+      "url": "https://www.musictheory.net/",
+      "kind": "Practice",
+      "keywords": "music theory ear training",
+      "description": "Music theory lessons and exercises."
+    },
+    {
+      "id": "teoria",
+      "name": "Teoria",
+      "url": "https://www.teoria.com/",
+      "kind": "Practice",
+      "keywords": "music ear training harmony",
+      "description": "Music theory and listening exercises."
+    },
+    {
+      "id": "skillsindia",
+      "name": "Skill India Digital",
+      "url": "https://www.skillindiadigital.gov.in/",
+      "kind": "Courses",
+      "keywords": "vocational skills career training",
+      "description": "Vocational training discovery in India."
+    },
+    {
+      "id": "linkedinlearn",
+      "name": "LinkedIn Learning",
+      "url": "https://www.linkedin.com/learning/",
+      "kind": "Courses",
+      "keywords": "professional career communication leadership",
+      "description": "Professional learning; subscription may be required."
+    },
+    {
+      "id": "ted",
+      "name": "TED",
+      "url": "https://www.ted.com/",
+      "kind": "Reference",
+      "keywords": "communication leadership public speaking",
+      "description": "Talks for learning and presentation study."
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum Developers",
+      "url": "https://ethereum.org/en/developers/",
+      "kind": "Reference",
+      "keywords": "blockchain web3 smart contracts",
+      "description": "Blockchain developer materials."
+    },
+    {
+      "id": "qiskit",
+      "name": "IBM Quantum Learning",
+      "url": "https://learning.quantum.ibm.com/",
+      "kind": "Courses",
+      "keywords": "quantum computing future technology",
+      "description": "Quantum computing learning."
+    }
+  ],
+  "departments": [
+    {
+      "department": "Artificial Intelligence",
+      "subjects": [
+        "Artificial intelligence fundamentals",
+        "Machine learning",
+        "Deep learning",
+        "Neural networks",
+        "Reinforcement learning",
+        "Supervised and unsupervised learning",
+        "Semi-supervised learning",
+        "Self-supervised learning",
+        "Generative AI",
+        "Large language models",
+        "Small language models",
+        "Transformers",
+        "Natural language processing",
+        "Computer vision",
+        "Speech recognition",
+        "Multimodal AI",
+        "Agentic AI",
+        "Autonomous AI agents",
+        "Multi-agent systems",
+        "Retrieval-augmented generation",
+        "Graph RAG",
+        "Model Context Protocol",
+        "Prompt engineering",
+        "Context engineering",
+        "Fine-tuning",
+        "LoRA and QLoRA",
+        "Model quantization",
+        "Model distillation",
+        "AI systems engineering",
+        "AI infrastructure",
+        "AI inference engineering",
+        "Distributed AI",
+        "Edge AI",
+        "Explainable AI",
+        "Responsible AI",
+        "AI alignment",
+        "AI safety",
+        "AI security",
+        "AI research",
+        "Artificial general intelligence concepts",
+        "AI evaluation and benchmarking"
+      ],
+      "resourceIds": [
+        "kaggle",
+        "kagglecomp",
+        "googleml",
+        "huggingface",
+        "fastai",
+        "pytorch",
+        "colab",
+        "arxiv"
+      ]
+    },
+    {
+      "department": "Programming Languages",
+      "subjects": [
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "Rust",
+        "Go",
+        "Kotlin",
+        "Swift",
+        "C#",
+        "PHP",
+        "Ruby",
+        "R",
+        "MATLAB",
+        "Julia",
+        "Scala",
+        "Dart",
+        "Bash",
+        "PowerShell",
+        "Assembly language",
+        "SQL",
+        "Functional programming",
+        "Object-oriented programming",
+        "Concurrent programming",
+        "Parallel programming"
+      ],
+      "resourceIds": [
+        "exercism",
+        "hackerrank",
+        "leetcode",
+        "codechef",
+        "codewars",
+        "codeforces",
+        "hackerearth",
+        "atcoder",
+        "freecodecamp"
+      ]
+    },
+    {
+      "department": "Software Development",
+      "subjects": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Angular",
+        "Vue.js",
+        "Svelte",
+        "Node.js",
+        "Express.js",
+        "FastAPI",
+        "Flask",
+        "Django",
+        "Spring Boot",
+        "ASP.NET",
+        "REST APIs",
+        "GraphQL",
+        "WebSockets",
+        "Full-stack development",
+        "Frontend development",
+        "Backend development",
+        "Mobile application development",
+        "Android development",
+        "iOS development",
+        "Flutter",
+        "React Native",
+        "Desktop applications",
+        "Software testing",
+        "Software architecture",
+        "Microservices",
+        "System design",
+        "Design patterns",
+        "Clean architecture",
+        "Distributed systems"
+      ],
+      "resourceIds": [
+        "freecodecamp",
+        "mdn",
+        "frontendmentor",
+        "theodin",
+        "githubskills",
+        "hackerrank",
+        "leetcode"
+      ]
+    },
+    {
+      "department": "Computer Science",
+      "subjects": [
+        "Computer fundamentals",
+        "Computer architecture",
+        "Operating systems",
+        "Linux",
+        "Windows administration",
+        "Computer networking",
+        "Data structures",
+        "Algorithms",
+        "Database management systems",
+        "Compiler design",
+        "Theory of computation",
+        "Computer graphics",
+        "Distributed computing",
+        "High-performance computing",
+        "Parallel computing",
+        "Information theory",
+        "Software engineering"
+      ],
+      "resourceIds": [
+        "leetcode",
+        "hackerrank",
+        "hackerearth",
+        "codechef",
+        "codeforces",
+        "atcoder",
+        "projecteuler",
+        "cisco"
+      ]
+    },
+    {
+      "department": "Data Science and Analytics",
+      "subjects": [
+        "Microsoft Excel",
+        "Advanced Excel",
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Python for data analysis",
+        "R programming",
+        "Pandas",
+        "NumPy",
+        "Statistics",
+        "Exploratory data analysis",
+        "Data visualization",
+        "Business analytics",
+        "Predictive analytics",
+        "Prescriptive analytics",
+        "Time-series forecasting",
+        "Statistical modelling",
+        "Experimentation",
+        "A/B testing"
+      ],
+      "resourceIds": [
+        "kaggle",
+        "kagglecomp",
+        "colab",
+        "sqlbolt",
+        "fred",
+        "googleml"
+      ]
+    },
+    {
+      "department": "Data Engineering",
+      "subjects": [
+        "ETL and ELT",
+        "Data pipelines",
+        "Apache Spark",
+        "PySpark",
+        "Apache Kafka",
+        "Apache Airflow",
+        "Hadoop",
+        "Databricks",
+        "Snowflake",
+        "Data warehouses",
+        "Data lakes",
+        "Lakehouses",
+        "Delta Lake",
+        "Apache Flink",
+        "dbt",
+        "Data governance",
+        "Data quality",
+        "Batch processing",
+        "Stream processing",
+        "Data architecture"
+      ],
+      "resourceIds": [
+        "datazoom",
+        "dbt",
+        "apache",
+        "postgres",
+        "sqlbolt",
+        "kaggle",
+        "docker"
+      ]
+    },
+    {
+      "department": "Databases",
+      "subjects": [
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "Oracle",
+        "Microsoft SQL Server",
+        "MongoDB",
+        "Redis",
+        "Cassandra",
+        "Elasticsearch",
+        "Neo4j",
+        "Vector databases",
+        "Pinecone",
+        "Weaviate",
+        "Qdrant",
+        "Chroma",
+        "pgvector",
+        "Database optimization",
+        "Database security",
+        "Database administration",
+        "Distributed databases"
+      ],
+      "resourceIds": [
+        "sqlbolt",
+        "postgres",
+        "hackerrank",
+        "leetcode",
+        "dbt"
+      ]
+    },
+    {
+      "department": "Cloud Computing, DevOps and MLOps",
+      "subjects": [
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud Platform",
+        "Cloud architecture",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Ansible",
+        "Jenkins",
+        "GitHub Actions",
+        "CI/CD",
+        "Git and GitHub",
+        "Infrastructure as code",
+        "Platform engineering",
+        "Site reliability engineering",
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry",
+        "MLflow",
+        "Kubeflow",
+        "MLOps",
+        "LLMOps",
+        "Model serving",
+        "Model monitoring",
+        "GPU infrastructure",
+        "CUDA",
+        "Cloud security",
+        "FinOps"
+      ],
+      "resourceIds": [
+        "aws",
+        "mslearn",
+        "googlecloud",
+        "docker",
+        "kube",
+        "linux",
+        "githubskills",
+        "datazoom"
+      ]
+    },
+    {
+      "department": "Cybersecurity",
+      "subjects": [
+        "Cybersecurity fundamentals",
+        "Ethical hacking in authorized environments",
+        "Network security",
+        "Application security",
+        "Web security",
+        "Cloud security",
+        "Cryptography",
+        "Digital forensics",
+        "Security operations",
+        "Incident response",
+        "Secure coding",
+        "Penetration testing in isolated laboratories",
+        "Identity and access management",
+        "AI security",
+        "Cybersecurity certifications preparation"
+      ],
+      "resourceIds": [
+        "portswigger",
+        "tryhackme",
+        "hackthebox",
+        "picoctf",
+        "cisco",
+        "linux"
+      ]
+    },
+    {
+      "department": "Electronics and Communication Engineering",
+      "subjects": [
+        "Basic electronics",
+        "Analog electronics",
+        "Digital electronics",
+        "Electronic devices",
+        "Network theory",
+        "Signals and systems",
+        "Digital signal processing",
+        "Communication systems",
+        "Wireless communication",
+        "Optical fiber communication",
+        "Antennas",
+        "Electromagnetic theory",
+        "Microprocessors",
+        "Microcontrollers",
+        "Embedded systems",
+        "VLSI",
+        "Verilog",
+        "SystemVerilog",
+        "FPGA",
+        "Semiconductor technology",
+        "PCB design",
+        "Arduino",
+        "ESP32",
+        "Raspberry Pi",
+        "Internet of Things",
+        "Industrial IoT"
+      ],
+      "resourceIds": [
+        "wokwi",
+        "tinkercad",
+        "falstad",
+        "hdlbits",
+        "vlab",
+        "phet"
+      ]
+    },
+    {
+      "department": "Electrical Engineering",
+      "subjects": [
+        "Electrical circuits",
+        "Electrical machines",
+        "Power systems",
+        "Power electronics",
+        "Control systems",
+        "Renewable energy",
+        "Smart grids",
+        "Electric vehicles",
+        "Battery management systems",
+        "Electrical safety",
+        "Industrial electrical systems"
+      ],
+      "resourceIds": [
+        "falstad",
+        "vlab",
+        "phet",
+        "tinkercad"
+      ]
+    },
+    {
+      "department": "Mechanical Engineering",
+      "subjects": [
+        "Engineering mechanics",
+        "Thermodynamics",
+        "Fluid mechanics",
+        "Heat transfer",
+        "Manufacturing",
+        "Material science",
+        "Machine design",
+        "Automobile engineering",
+        "CAD",
+        "CAM",
+        "SolidWorks",
+        "CATIA",
+        "ANSYS",
+        "Mechatronics",
+        "Industrial engineering"
+      ],
+      "resourceIds": [
+        "freecad",
+        "autodesk",
+        "vlab",
+        "phet"
+      ]
+    },
+    {
+      "department": "Civil Engineering and Architecture",
+      "subjects": [
+        "Structural engineering",
+        "Construction management",
+        "Geotechnical engineering",
+        "Transportation engineering",
+        "Environmental engineering",
+        "Surveying",
+        "AutoCAD",
+        "Revit",
+        "BIM",
+        "Architecture",
+        "Urban planning",
+        "Sustainable construction"
+      ],
+      "resourceIds": [
+        "autodesk",
+        "freecad",
+        "vlab",
+        "geogebra"
+      ]
+    },
+    {
+      "department": "Robotics and Automation",
+      "subjects": [
+        "Robotics fundamentals",
+        "Robot operating system",
+        "ROS2",
+        "Industrial robotics",
+        "Computer vision for robotics",
+        "Autonomous vehicles",
+        "Drone technology",
+        "Control engineering",
+        "PLC programming",
+        "SCADA",
+        "Industrial automation",
+        "Digital twins",
+        "Predictive maintenance"
+      ],
+      "resourceIds": [
+        "ros",
+        "gazebo",
+        "wokwi",
+        "tinkercad",
+        "vlab"
+      ]
+    },
+    {
+      "department": "Mathematics",
+      "subjects": [
+        "Basic arithmetic",
+        "Algebra",
+        "Geometry",
+        "Trigonometry",
+        "Calculus",
+        "Linear algebra",
+        "Probability",
+        "Statistics",
+        "Discrete mathematics",
+        "Differential equations",
+        "Numerical methods",
+        "Optimization",
+        "Graph theory",
+        "Mathematical modelling",
+        "Engineering mathematics",
+        "Mathematics for AI and ML"
+      ],
+      "resourceIds": [
+        "khan",
+        "geogebra",
+        "desmos",
+        "projecteuler",
+        "phet",
+        "openstax"
+      ]
+    },
+    {
+      "department": "Science",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Astronomy",
+        "Astrophysics",
+        "Environmental science",
+        "Biotechnology",
+        "Genetics",
+        "Microbiology",
+        "Quantum physics",
+        "Material science",
+        "Nanotechnology",
+        "Earth science",
+        "Space science"
+      ],
+      "resourceIds": [
+        "phet",
+        "vlab",
+        "nasa",
+        "openstax",
+        "khan"
+      ]
+    },
+    {
+      "department": "Medicine and Healthcare",
+      "subjects": [
+        "Anatomy",
+        "Physiology",
+        "Biochemistry",
+        "Pathology",
+        "Pharmacology",
+        "Microbiology",
+        "Nursing",
+        "Public health",
+        "Nutrition",
+        "Medical terminology",
+        "Healthcare management",
+        "Medical informatics",
+        "Biomedical engineering",
+        "AI in healthcare",
+        "Medical research methodology"
+      ],
+      "resourceIds": [
+        "who",
+        "pubmed",
+        "medline",
+        "openstax"
+      ]
+    },
+    {
+      "department": "Business and Management",
+      "subjects": [
+        "Business administration",
+        "MBA subjects",
+        "Entrepreneurship",
+        "Startup development",
+        "Product management",
+        "Project management",
+        "Human resource management",
+        "Operations management",
+        "Supply chain management",
+        "Business strategy",
+        "Business communication",
+        "Leadership",
+        "Consulting",
+        "Agile",
+        "Scrum"
+      ],
+      "resourceIds": [
+        "sba",
+        "hubspot",
+        "openlearn",
+        "skillshop"
+      ]
+    },
+    {
+      "department": "Finance, Accounting and Economics",
+      "subjects": [
+        "Financial accounting",
+        "Management accounting",
+        "Cost accounting",
+        "Corporate finance",
+        "Banking",
+        "Economics",
+        "Microeconomics",
+        "Macroeconomics",
+        "Taxation",
+        "Financial modelling",
+        "Financial markets",
+        "Stock market education",
+        "Portfolio management",
+        "Risk management",
+        "FinTech",
+        "Quantitative finance",
+        "Personal finance",
+        "Financial literacy"
+      ],
+      "resourceIds": [
+        "cfainstitute",
+        "investopedia",
+        "fred",
+        "khan",
+        "openstax"
+      ]
+    },
+    {
+      "department": "Marketing and Sales",
+      "subjects": [
+        "Digital marketing",
+        "Search engine optimization",
+        "Search engine marketing",
+        "Social media marketing",
+        "Content marketing",
+        "Email marketing",
+        "Advertising",
+        "Branding",
+        "E-commerce",
+        "Sales management",
+        "Market research",
+        "Customer relationship management",
+        "Marketing analytics"
+      ],
+      "resourceIds": [
+        "hubspot",
+        "skillshop",
+        "linkedinlearn"
+      ]
+    },
+    {
+      "department": "Design and Creative Arts",
+      "subjects": [
+        "UI design",
+        "UX design",
+        "Graphic design",
+        "Figma",
+        "Adobe Photoshop",
+        "Illustrator",
+        "Blender",
+        "3D modelling",
+        "Animation",
+        "Motion graphics",
+        "Photography",
+        "Video editing",
+        "Cinematography",
+        "Visual storytelling",
+        "Interior design",
+        "Fashion design"
+      ],
+      "resourceIds": [
+        "figma",
+        "blender",
+        "adobe",
+        "tinkercad",
+        "smithsonian"
+      ]
+    },
+    {
+      "department": "Game Development",
+      "subjects": [
+        "Game design",
+        "Unity",
+        "Unreal Engine",
+        "Godot",
+        "C# game development",
+        "C++ game development",
+        "Game physics",
+        "Game AI",
+        "Multiplayer systems",
+        "2D games",
+        "3D games",
+        "AR and VR development"
+      ],
+      "resourceIds": [
+        "unity",
+        "godot",
+        "unreal",
+        "blender"
+      ]
+    },
+    {
+      "department": "Law and Governance",
+      "subjects": [
+        "Legal fundamentals",
+        "Constitutional law",
+        "Corporate law",
+        "Criminal law",
+        "Civil law",
+        "Intellectual property",
+        "Cyber law",
+        "International law",
+        "Public administration",
+        "Public policy",
+        "Legal research",
+        "Legal writing"
+      ],
+      "resourceIds": [
+        "indiacode",
+        "lawcornell",
+        "openlearn"
+      ]
+    },
+    {
+      "department": "Languages",
+      "subjects": [
+        "English",
+        "Telugu",
+        "Hindi",
+        "Tamil",
+        "Kannada",
+        "Malayalam",
+        "Sanskrit",
+        "French",
+        "German",
+        "Spanish",
+        "Japanese",
+        "Korean",
+        "Mandarin",
+        "Arabic",
+        "Russian",
+        "Italian",
+        "Portuguese",
+        "Other languages through an extensible language catalog"
+      ],
+      "resourceIds": [
+        "duolingo",
+        "bbcenglish",
+        "purdue",
+        "gutenberg"
+      ]
+    },
+    {
+      "department": "Humanities and Social Sciences",
+      "subjects": [
+        "History",
+        "Geography",
+        "Political science",
+        "Sociology",
+        "Psychology",
+        "Philosophy",
+        "Anthropology",
+        "International relations",
+        "Literature",
+        "Ethics",
+        "Journalism",
+        "Mass communication",
+        "Cultural studies"
+      ],
+      "resourceIds": [
+        "gutenberg",
+        "smithsonian",
+        "openlearn",
+        "scholar"
+      ]
+    },
+    {
+      "department": "School Education",
+      "subjects": [
+        "Kindergarten through Class 12",
+        "CBSE",
+        "ICSE",
+        "State boards",
+        "International curricula",
+        "Mathematics",
+        "Science",
+        "Social studies",
+        "English",
+        "Computer science",
+        "Environmental studies",
+        "Chapter-wise explanations",
+        "Homework assistance",
+        "Age-appropriate practice examinations"
+      ],
+      "resourceIds": [
+        "diksha",
+        "ncert",
+        "khan",
+        "phet",
+        "openstax"
+      ]
+    },
+    {
+      "department": "Competitive Examinations",
+      "subjects": [
+        "JEE Main",
+        "JEE Advanced",
+        "NEET",
+        "GATE",
+        "UPSC",
+        "SSC",
+        "CAT",
+        "GMAT",
+        "GRE",
+        "IELTS",
+        "TOEFL",
+        "SAT",
+        "Banking examinations",
+        "Government examinations",
+        "Campus placements",
+        "Aptitude",
+        "Logical reasoning",
+        "Verbal ability",
+        "Quantitative aptitude"
+      ],
+      "resourceIds": [
+        "nta",
+        "upsc",
+        "ssc",
+        "ets",
+        "khan",
+        "ncert"
+      ]
+    },
+    {
+      "department": "Research and Innovation",
+      "subjects": [
+        "Research methodology",
+        "Literature reviews",
+        "Academic writing",
+        "Scientific experimentation",
+        "Hypothesis development",
+        "Statistical testing",
+        "Research paper analysis",
+        "Citation management",
+        "LaTeX",
+        "Research ethics",
+        "Patent fundamentals",
+        "Reproducible research"
+      ],
+      "resourceIds": [
+        "arxiv",
+        "scholar",
+        "zotero",
+        "pubmed",
+        "purdue"
+      ]
+    },
+    {
+      "department": "Personal and Professional Development",
+      "subjects": [
+        "Communication skills",
+        "Public speaking",
+        "Personality development",
+        "Leadership",
+        "Time management",
+        "Productivity",
+        "Critical thinking",
+        "Problem-solving",
+        "Decision-making",
+        "Negotiation",
+        "Resume writing",
+        "Interview preparation",
+        "Career development"
+      ],
+      "resourceIds": [
+        "linkedinlearn",
+        "ted",
+        "hubspot",
+        "openlearn",
+        "skillsindia"
+      ]
+    },
+    {
+      "department": "Agriculture and Environmental Studies",
+      "subjects": [
+        "Agricultural science",
+        "Soil science",
+        "Crop management",
+        "Smart farming",
+        "Precision agriculture",
+        "Agricultural technology",
+        "Sustainable development",
+        "Climate science",
+        "Renewable energy",
+        "Environmental management"
+      ],
+      "resourceIds": [
+        "fao",
+        "nasa",
+        "phet",
+        "openstax"
+      ]
+    },
+    {
+      "department": "Music and Performing Arts",
+      "subjects": [
+        "Music theory",
+        "Singing",
+        "Guitar",
+        "Piano",
+        "Musical instruments",
+        "Music production",
+        "Audio engineering",
+        "Dance",
+        "Theatre",
+        "Acting",
+        "Performing arts"
+      ],
+      "resourceIds": [
+        "musictheory",
+        "teoria",
+        "smithsonian",
+        "adobe"
+      ]
+    },
+    {
+      "department": "Vocational and Practical Skills",
+      "subjects": [
+        "Automotive maintenance",
+        "Electrical maintenance",
+        "Plumbing",
+        "Carpentry",
+        "Welding theory",
+        "Culinary arts",
+        "Hospitality",
+        "Logistics",
+        "Retail management",
+        "Workplace safety",
+        "Industrial maintenance"
+      ],
+      "resourceIds": [
+        "skillsindia",
+        "linkedinlearn",
+        "tinkercad",
+        "freecad"
+      ]
+    },
+    {
+      "department": "Emerging and Future Technologies",
+      "subjects": [
+        "Quantum computing",
+        "Blockchain",
+        "Web3",
+        "Augmented reality",
+        "Virtual reality",
+        "Spatial computing",
+        "Digital twins",
+        "Edge computing",
+        "Neuromorphic computing",
+        "Human-computer interaction",
+        "Brain-computer interfaces",
+        "Sustainable technology",
+        "Advanced computing architectures"
+      ],
+      "resourceIds": [
+        "ethereum",
+        "qiskit",
+        "huggingface",
+        "nasa",
+        "ros",
+        "arxiv"
+      ]
+    }
+  ]
+}
