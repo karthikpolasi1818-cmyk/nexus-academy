@@ -9,7 +9,7 @@ const links = [
  {href:"/advanced-exams",label:"Mock Tests"},
  {href:"/ultimate",label:"Student Workspace"},
  {href:"/resources",label:"Practice Platforms"},
- {href:"/university",label:"Universal University"},
+ {href:"/university",label:"All Courses & Branches"},
  {href:"/live-labs",label:"Live Labs"}
 ];
 
